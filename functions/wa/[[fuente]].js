@@ -20,8 +20,8 @@ const SURL_DEF = 'https://zgihrwqfyvgyapbwzkvw.supabase.co';
 
 // Sin origen conocido el mensaje es idéntico al de siempre (_redirects /wa y /wa-en).
 const TEXTO = {
-  es: { saludo: 'Hola PRODIGY 👋', y: 'y', resto: 'quiero cotizar un trabajo de laboratorio dental.' },
-  en: { saludo: 'Hi PRODIGY 👋', y: 'and', resto: "I'd like a quote for a dental lab case." },
+  es: { saludo: 'Hola PRODIGY 👋', y: 'y', resto: 'quiero cotizar un trabajo de laboratorio dental.', escaneo: 'quiero agendar un escaneo intraoral a domicilio.' },
+  en: { saludo: 'Hi PRODIGY 👋', y: 'and', resto: "I'd like a quote for a dental lab case.", escaneo: "I'd like to book an on-site intraoral scan." },
 };
 
 const FRASES = {
@@ -30,12 +30,14 @@ const FRASES = {
     tiktok: 'los vi en TikTok', youtube: 'los vi en YouTube', linkedin: 'los vi en LinkedIn',
     web: 'vi su página web', tarjeta: 'vi su tarjeta', volante: 'vi su volante', qr: 'escaneé su código QR',
     correo: 'recibí su correo', referido: 'me recomendaron con ustedes', evento: 'los conocí en un evento',
+    nfc: 'toqué el mini escáner que me dejaron',
   },
   en: {
     google: 'I found you on Google', instagram: 'I saw you on Instagram', facebook: 'I saw you on Facebook',
     tiktok: 'I saw you on TikTok', youtube: 'I saw you on YouTube', linkedin: 'I saw you on LinkedIn',
     web: 'I saw your website', tarjeta: 'I saw your card', volante: 'I saw your flyer', qr: 'I scanned your QR code',
     correo: 'I got your email', referido: 'I was referred to you', evento: 'we met at an event',
+    nfc: 'I tapped the mini scanner you left me',
   },
 };
 
@@ -118,8 +120,13 @@ export async function onRequest(context) {
     fuente = limpiar(segs.join('-')) || desdeReferer(ref);
     fuente = ALIAS[fuente] || fuente; // /wa/maps y /wa/google cuentan juntos
     const t = TEXTO[lang];
-    const frase = FRASES[lang][fuente];
-    const texto = frase ? `${t.saludo} ${frase} ${t.y} ${t.resto}` : `${t.saludo} ${t.resto}`;
+    // Escaneo a domicilio: /wa/escaneo-<canal> (volante, ig, google…) y /wa/nfc-<n> (mini escáner NFC por clínica)
+    // piden agendar un escaneo; la frase sale del canal del sufijo. La fuente completa se anota igual (nfc-03 ≠ nfc-04).
+    const tema = /^(escaneo|nfc)(-|$)/.test(fuente) ? 'escaneo' : '';
+    const sufijo = fuente.split('-').slice(1).join('-');
+    const frase = FRASES[lang][fuente] || (tema && (FRASES[lang][ALIAS[sufijo] || sufijo] || (fuente.startsWith('nfc') ? FRASES[lang].nfc : '')));
+    const resto = tema ? t.escaneo : t.resto;
+    const texto = frase ? `${t.saludo} ${frase} ${t.y} ${resto}` : `${t.saludo} ${resto}`;
     destino = `https://wa.me/${NUMERO}?text=${encodeURIComponent(texto)}`;
 
     const ua = request.headers.get('User-Agent') || '';
