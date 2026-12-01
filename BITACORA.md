@@ -9,6 +9,10 @@
 
 ---
 
+## 2026-12-01 (c) — Guías: capturas sin recorte (paridad)
+
+- ✅ /guias-quirurgicas «Del plan digital a la guía impresa»: las 3 capturas pasan de object-fit:cover (recortaba 13–18 %) a contain con fondo oscuro, en ambos sitios. audit-media: 0 botones grises en la página (antes 7, arreglado con el reset del FAQ). SW prodigy-v78.
+
 ## 2026-12-01 (b) — TrueFit Pro5 en /escaneo-fotogrametria
 
 - 🟡 Sección #truefit: kit de scanbodies para arcada edéntula de Aidite (Topimplant · Warantec), en «Próximamente · certificación INVIMA». Video oficial Qb-20MNAjBs sin botones de YouTube, 4 tarjetas (área pequeña, coincidencia < 0,005 mm, RMS ≈ 0,02 mm, largos S/M/L/X + conector), foto del kit (assets/aidite-truefit-pro5-kit.webp, recorte de la imagen del fabricante), compatibilidad por rosca de tornillo y los 5 pasos del registro. Cifras del folleto del fabricante.
