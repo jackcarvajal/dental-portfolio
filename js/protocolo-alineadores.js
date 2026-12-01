@@ -29,7 +29,7 @@
       '#protocolo-aln details.pa-tip{border-color:rgba(0,255,65,.25);background:rgba(0,255,65,.03)}',
       '#protocolo-aln summary{cursor:pointer;font-weight:800;color:#00d2ff}',
       '#protocolo-aln details details summary{color:#D4AF37;font-size:.88rem}',
-      '#protocolo-aln details.pa-warn summary{color:#D946A6}',
+      '#protocolo-aln details.pa-warn summary{color:#FF8FB3}',
       '#protocolo-aln details.pa-tip summary{color:#00FF41}',
       '#protocolo-aln .pa-lead{margin:8px 0 2px;color:#94a3b8;font-size:.85rem}',
       '#protocolo-aln ul{margin:8px 0 0 18px;padding:0}',
