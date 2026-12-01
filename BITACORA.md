@@ -9,6 +9,11 @@
 
 ---
 
+## 2026-12-01 (b) — TrueFit Pro5 en /escaneo-fotogrametria
+
+- 🟡 Sección #truefit: kit de scanbodies para arcada edéntula de Aidite (Topimplant · Warantec), en «Próximamente · certificación INVIMA». Video oficial Qb-20MNAjBs sin botones de YouTube, 4 tarjetas (área pequeña, coincidencia < 0,005 mm, RMS ≈ 0,02 mm, largos S/M/L/X + conector), foto del kit (assets/aidite-truefit-pro5-kit.webp, recorte de la imagen del fabricante), compatibilidad por rosca de tornillo y los 5 pasos del registro. Cifras del folleto del fabricante.
+- ✅ Reproductor «limpio» de YouTube ahora es componente: js/yt-limpio.js + css/yt-limpio.css (?v=20261201a), por data-yt / data-yt-subs / data-yt-final. escaner-domicilio.html sigue con su copia en línea (migrarlo cuando se toque). escaner-domicilio: el aviso de implantes enlaza a #truefit. SW prodigy-v76.
+
 ## 2026-12-01 (a) — Search Console: redirecciones que daban 404, artículos nuevos con noindex
 
 - ✅ _redirects: Cloudflare cuenta como «dinámica» toda regla que va después de la primera con * y solo aplica 100 → las 15 últimas (carillas-porcelana, full-arch-digital, modelo-estudio, rehabilitacion-oral, ferula-*, encerado-diagnostico, blanqueamiento-dental…) daban 404. Las 14 dinámicas pasan al final del archivo; quitada /ferulas-oclusales → /impresion-3d (habría tapado la página real); full-arch-digital → /rehabilitacion-sobre-implantes. tools/audit.mjs §6b lo vigila (crítico si >100).
