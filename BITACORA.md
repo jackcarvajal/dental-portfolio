@@ -9,6 +9,13 @@
 
 ---
 
+## 2026-12-01 (a) — Search Console: redirecciones que daban 404, artículos nuevos con noindex
+
+- ✅ _redirects: Cloudflare cuenta como «dinámica» toda regla que va después de la primera con * y solo aplica 100 → las 15 últimas (carillas-porcelana, full-arch-digital, modelo-estudio, rehabilitacion-oral, ferula-*, encerado-diagnostico, blanqueamiento-dental…) daban 404. Las 14 dinámicas pasan al final del archivo; quitada /ferulas-oclusales → /impresion-3d (habría tapado la página real); full-arch-digital → /rehabilitacion-sobre-implantes. tools/audit.mjs §6b lo vigila (crítico si >100).
+- ✅ Artículos nuevos «Excluida por noindex»: article.html no encontraba el artículo en la copia vieja de articles.js (Googlebot guarda los JS semanas) y ponía noindex. Ahora pide articles.js?t=… una vez antes de rendirse; ARTICLES pasa a var (auto-journal.js igual).
+- ✅ Home: quitado el SearchAction (apuntaba a seguimiento-caso?id={search_term_string}; Google retiró ese cuadro en 2024). Enlaces a index.html → / en flujo-fresado/impresion/lab y patient.
+- 💡 Esperado en Search Console (no se toca): /app, /api y patient bloqueados por robots; http/www/.html con redirección; ?lang=en «alternativa con canónica»; plantillas ${r.id} ya hacen 301 al blog. SW prodigy-v75.
+
 ## 2026-11-27 (a) — Planes de créditos de Alejandro: escalera nueva
 
 - 🟡 SQL sql/creditos-planes-escalera-2026.sql (pendiente de correr): Bronce 50 u USD 600 · Plata 100 u USD 1.100 · Oro 200 u USD 2.000 · Platino 500 u USD 4.500 (12 → 11 → 10 → 9 por unidad); urgencias simples sin recargo solo en Oro y Platino; Bronce ya no dice «máximo 24 h». Definición canónica de creditos_cotizar_pedido corregida igual en sql/creditos-diseno-2026.sql.

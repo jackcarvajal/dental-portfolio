@@ -161,6 +161,20 @@ if (existsSync(hf)) readFileSync(hf, 'utf8').split(/\r?\n/).forEach((l, i) => {
 critical += hdrIssues;
 if (!hdrIssues) console.log('   \x1b[32m✓ todas las líneas caben (≤ 2.000)\x1b[0m');
 
+/* ── 6b. _redirects: límite de 100 reglas dinámicas (crítico) ──── */
+// Cloudflare cuenta como «dinámica» TODA regla que vaya después de la primera con * o :placeholder, y solo aplica
+// 100: el resto se ignora en silencio (dic-2026: 15 redirecciones 301 de PRODIGY daban 404 en Search Console).
+hdr('6b) _redirects: reglas estáticas antes de las dinámicas (límite de 100 dinámicas)');
+if (existsSync(rf)) {
+  const reglas = readFileSync(rf, 'utf8').split(/\r?\n/).map((l, i) => [l.trim(), i + 1]).filter(([l]) => l && !l.startsWith('#'));
+  const primera = reglas.findIndex(([l]) => /\*|\/:/.test(l.split(/\s+/)[0]));
+  const dinamicas = primera < 0 ? 0 : reglas.length - primera;
+  const tarde = primera < 0 ? [] : reglas.slice(primera).filter(([l]) => !/\*|\/:/.test(l.split(/\s+/)[0]));
+  if (dinamicas > 100) { critical++; console.log(`   \x1b[31m✗ ${dinamicas} reglas cuentan como dinámicas (máx. 100): desde _redirects:${reglas[primera + 100][1]} Cloudflare las ignora. Sube las estáticas antes de la primera dinámica (línea ${reglas[primera][1]})\x1b[0m`); }
+  else if (tarde.length) console.log(`   \x1b[33m⚠ ${tarde.length} reglas estáticas después de la primera dinámica (línea ${reglas[primera][1]}): cuentan como dinámicas (${dinamicas}/100)\x1b[0m`);
+  else console.log(`   \x1b[32m✓ estáticas primero; ${dinamicas} dinámicas (≤ 100)\x1b[0m`);
+}
+
 /* ── 7. Política comercial: nada gratis · revisión adicional = 20 % (crítico) ──── */
 // Decisión de Alejandro (22-nov-2026): ningún caso, consulta ni evaluación es gratis (la valoración del caso es opcional
 // y con costo) y, tras las 2 revisiones incluidas, cada revisión cuesta el 20 %. Las páginas llegaron a prometer

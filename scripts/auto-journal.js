@@ -883,7 +883,7 @@ function serializeArticles(articles) {
    Última actualización automática: ${todayISO()}
    ============================================================ */
 
-const ARTICLES = [
+var ARTICLES = [
 
 `;
   const footer = `

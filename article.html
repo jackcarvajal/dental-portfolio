@@ -444,6 +444,15 @@ function _aEscH(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;
   if (!id) { location.replace('/journal'); return; }
 
   const art = getArticle(id);
+  if (!art && !window.__artFresco) {
+    /* No está en la copia de articles.js que el navegador (o Googlebot, que guarda los JS semanas) tenía en caché:
+       pedir la vigente UNA vez antes de rendirse. Sin esto, los artículos nuevos salían «no encontrado» + noindex
+       y Search Console los marcaba «Excluida por noindex» (nov-2026). articles.js declara ARTICLES con var → se reemplaza. */
+    window.__artFresco = 1;
+    var sf = document.createElement('script'); sf.src = 'articles.js?t=' + Date.now();
+    sf.onload = sf.onerror = function () { init(); };
+    document.head.appendChild(sf); return;
+  }
   if (!art) {
     /* Enlace viejo a un artículo repetido que se retiró: ir a la versión vigente del mismo tema */
     const vigente = getArticleMismoTema(id);

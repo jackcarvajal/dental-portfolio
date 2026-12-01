@@ -18,8 +18,6 @@
 /ARCHITECTURE.md                /404.html  302
 /PENDIENTES-DNS-EMAIL.md        /404.html  302
 /ESTANDARES-TECNICOS.md         /404.html  302
-/sql/*                          /404.html  302
-/supabase/*                     /404.html  302
 # Páginas de trabajo interno (plantilla y vistas previas): no son para el público
 /_plantilla-publica             /404.html  302
 /_plantilla-publica.html        /404.html  302
@@ -29,14 +27,7 @@
 /spider-preview.html            /404.html  302
 /flujo-diseno-preview           /flujo-diseno  301
 /flujo-diseno-preview.html      /flujo-diseno  301
-/*.md                           /404.html  302
-/*.bat                          /404.html  302
-/MEMORY/*                       /404.html  302
-/scripts/*                      /404.html  302
-/tools/*                        /404.html  302
-/tests/*                        /404.html  302
 /marketing-social.txt           /404.html  302
-/.github/*                      /404.html  302
 /js/supabase-mock.js            /404.html  302
 /SESIONES.md                    /404.html  302
 /PENDIENTES.md                  /404.html  302
@@ -45,10 +36,7 @@
 /MAP.md                         /404.html  302
 /VERIFICAR.md                   /404.html  302
 /.env                           /404.html  302
-/.env.*                         /404.html  302
-/*.log                          /404.html  302
 /wp-login.php                   /404.html  302
-/wp-admin/*                     /404.html  302
 /xmlrpc.php                     /404.html  302
 
 # ─────────────────────────────────────────────────────────────
@@ -121,7 +109,6 @@
 /orden-de-trabajo       /orden-laboratorio.html   301
 /prescripcion           /orden-laboratorio.html   301
 # Link corto para el QR de casos (QR menos denso) → enrutador por rol
-/c/:code                /app/caso-qr.html?c=:code   302
 /mis-referidos          /app/referidos-portal.html  200
 /labs                   /para-laboratorios.html     301
 /laboratorios           /para-laboratorios.html     301
@@ -162,7 +149,6 @@
 # Para APAGAR:   vuelve a comentarlas (agrega # al inicio)
 # Acceso staff durante mantenimiento: /app/login.html directo
 # ─────────────────────────────────────────────────────────────
-/app/*                /app/:splat           200
 
 # /alineadores-cad       /alineadores-cad.html       200  ← CF sirve nativo (200 causaba ERR_TOO_MANY_REDIRECTS)
 /alineadores            /alineadores-cad.html       301
@@ -185,9 +171,29 @@
 /placa-miorrelajante       /ferulas-oclusales  301
 /splint-oclusal            /ferulas-oclusales  301
 /ferula-michigan           /ferulas-oclusales  301
-/full-arch-digital         /diseno-remoto    301
+/full-arch-digital         /rehabilitacion-sobre-implantes 301
 /carillas-porcelana        /carillas         301
 /encerado-diagnostico      /diseno-remoto    301
 /modelo-estudio            /impresion-3d     301
-/ferulas-oclusales         /impresion-3d     301
 /blanqueamiento-dental     /impresion-3d     301
+
+# ─────────────────────────────────────────────────────────────
+# REGLAS DINÁMICAS (con * o :placeholder) — SIEMPRE AL FINAL DEL ARCHIVO.
+# Cloudflare Pages cuenta como «dinámica» toda regla que venga DESPUÉS de la primera dinámica
+# y solo aplica 100 dinámicas: lo que pase de ahí se ignora en silencio (dic-2026: 15 redirecciones
+# 301 daban 404 y Search Console las marcaba). Las reglas estáticas nuevas van ARRIBA de esta sección.
+# ─────────────────────────────────────────────────────────────
+/sql/*                          /404.html  302
+/supabase/*                     /404.html  302
+/*.md                           /404.html  302
+/*.bat                          /404.html  302
+/MEMORY/*                       /404.html  302
+/scripts/*                      /404.html  302
+/tools/*                        /404.html  302
+/tests/*                        /404.html  302
+/.github/*                      /404.html  302
+/.env.*                         /404.html  302
+/*.log                          /404.html  302
+/wp-admin/*                     /404.html  302
+/c/:code                /app/caso-qr.html?c=:code   302
+/app/*                /app/:splat           200
