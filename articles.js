@@ -8716,17 +8716,17 @@ var ARTICLES = [
         [
           "Norte",
           "Usaquén, Suba, Chicó, Santa Bárbara, Cedritos, Colina",
-          "Lunes a viernes"
+          "Lunes a sábado (sábado solo en la mañana)"
         ],
         [
           "Chapinero y centro",
           "Chapinero, Rosales, Teusaquillo, Barrios Unidos",
-          "Lunes a viernes"
+          "Lunes a sábado (sábado solo en la mañana)"
         ],
         [
           "Occidente y sur",
           "Engativá, Fontibón, Modelia, Kennedy, Puente Aranda, Bosa",
-          "Lunes a viernes"
+          "Lunes a sábado (sábado solo en la mañana)"
         ],
         [
           "Municipios aledaños",
@@ -8774,7 +8774,7 @@ var ARTICLES = [
   "faq": [
     {
       "q": "¿El servicio de escáner a domicilio está disponible los fines de semana?",
-      "a": "No. El servicio a domicilio es de lunes a viernes, de 8 a. m. a 5 p. m. Sábados, domingos y festivos no hay visitas."
+      "a": "Los sábados sí, de 8 a. m. a 12 m.: la cita debe terminar a más tardar al mediodía. Entre semana vamos de 8 a. m. a 5 p. m. Domingos y festivos no hay visitas."
     },
     {
       "q": "¿Puedo usar el STL para enviarlo a cualquier laboratorio o fresadora?",
