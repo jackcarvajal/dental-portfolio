@@ -9,6 +9,10 @@
 
 ---
 
+## 2026-12-01 (d) — Escaneo a domicilio: condiciones únicas en todo el sitio
+
+- ✅ Decisión de Alejandro: toda Bogotá (municipios aledaños según disponibilidad y viabilidad, viáticos a cargo de la clínica), lunes a viernes, pago 50 % para agendar + 50 % al terminar la visita, STL casi inmediato y máximo 2 h (hasta 8 h si el operario tiene otra urgencia). /escaner-domicilio: zonas (5 tarjetas), pasos, tarifas (50/50: 60/140/90 mil), formulario (zonas nuevas, sábado bloqueado), políticas, FAQ y JSON-LD (offer ya no en «price 0»). Se quitó el «$60.000» que contradecía las tarjetas y «planes sin costo de domicilio» (→ tarifa preferencial). Alineados: portada (STL 24 h → 2 h), menú y bot (header.js ?v=20261201a en 104 páginas), preguntas, soporte (+ i18n), nosotros, diseno-remoto, fotogrametría, blog de carillas y el artículo del escáner (Trios 5 → Rapid 5, sin sábados). Solo PRODIGY (Alejandro no tiene escaneo). SW prodigy-v79.
+
 ## 2026-12-01 (c) — Guías: capturas sin recorte (paridad)
 
 - ✅ /guias-quirurgicas «Del plan digital a la guía impresa»: las 3 capturas pasan de object-fit:cover (recortaba 13–18 %) a contain con fondo oscuro, en ambos sitios. audit-media: 0 botones grises en la página (antes 7, arreglado con el reset del FAQ). SW prodigy-v78.

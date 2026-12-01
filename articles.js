@@ -8699,7 +8699,7 @@ var ARTICLES = [
     },
     {
       "tipo": "p",
-      "texto": "Trabajamos con el 3Shape Trios 5, uno de los escáneres de mayor precisión del mercado (±20 µm). Es inalámbrico, rápido y cómodo para el paciente. El archivo se exporta en STL estándar compatible con cualquier software CAD y cualquier fresadora del mercado."
+      "texto": "Llevamos nuestro escáner intraoral Aidite Rapid 5: rápido y cómodo para el paciente, sin silicona. El archivo se exporta en STL estándar compatible con cualquier software CAD y cualquier fresadora del mercado."
     },
     {
       "tipo": "h2",
@@ -8710,23 +8710,28 @@ var ARTICLES = [
       "cabeceras": [
         "Zona",
         "Barrios",
-        "Tiempo de llegada"
+        "Disponibilidad"
       ],
       "filas": [
         [
-          "Norte Bogotá",
-          "Usaquén, Santa Bárbara, Cedritos, Unicentro, Toberin",
-          "30–45 min"
+          "Norte",
+          "Usaquén, Suba, Chicó, Santa Bárbara, Cedritos, Colina",
+          "Lunes a viernes"
         ],
         [
-          "Centro Bogotá",
-          "Chapinero, Cabrera, Quinta Camacho",
-          "45–60 min"
+          "Chapinero y centro",
+          "Chapinero, Rosales, Teusaquillo, Barrios Unidos",
+          "Lunes a viernes"
         ],
         [
-          "Occidente",
-          "Fontibón, Engativá, Suba (consultar disponibilidad)",
-          "60+ min (previa agenda)"
+          "Occidente y sur",
+          "Engativá, Fontibón, Modelia, Kennedy, Puente Aranda, Bosa",
+          "Lunes a viernes"
+        ],
+        [
+          "Municipios aledaños",
+          "Chía, Cajicá, Sopó, La Calera, Funza, Mosquera",
+          "Según disponibilidad y viabilidad; viáticos a cargo de la clínica"
         ]
       ]
     },
@@ -8736,7 +8741,7 @@ var ARTICLES = [
     },
     {
       "tipo": "p",
-      "texto": "El proceso es: (1) Escríbenos por WhatsApp con la pieza(s) a escanear y la fecha ideal. (2) Confirmamos disponibilidad y te damos la ventana horaria. (3) El técnico llega con el escáner, escanea al paciente en 5–15 minutos según el caso. (4) Enviamos el STL y arrancamos el diseño CAD en paralelo. Tiempo total desde el escaneo hasta recibir el diseño: 24 horas."
+      "texto": "El proceso es: (1) Agenda en /escaner-domicilio o por WhatsApp, con mínimo 24 horas de anticipación, diciendo qué piezas hay que escanear. (2) Confirmamos disponibilidad, te damos la ventana horaria y pagas el 50 % para reservar el cupo. (3) El técnico llega con el escáner y escanea al paciente en 5–15 minutos según el caso; el otro 50 % se paga al terminar la visita. (4) Te enviamos el STL casi de inmediato, en máximo 2 horas (hasta 8 horas si el técnico debe atender otra urgencia), y si el diseño queda con nosotros arrancamos en paralelo: lo recibes en 24 horas."
     },
     {
       "tipo": "h2",
@@ -8758,7 +8763,7 @@ var ARTICLES = [
     },
     {
       "tipo": "p",
-      "texto": "El escaneo a domicilio en Bogotá se cobra por visita, sin límite de piezas en esa sesión. Si el diseño se encarga a PRODIGY, el valor del escaneo se descuenta del diseño. El valor exacto lo ves al reservar en /escaner-domicilio."
+      "texto": "El escaneo a domicilio en Bogotá se cobra por visita y por número de pacientes, sin límite de piezas, con el desplazamiento incluido dentro de la ciudad. Pagas el 50 % para reservar y el otro 50 % al terminar la visita. Si el trabajo se queda en PRODIGY tienes descuento. El valor exacto lo ves al reservar en /escaner-domicilio."
     },
     {
       "tipo": "quote",
@@ -8769,7 +8774,7 @@ var ARTICLES = [
   "faq": [
     {
       "q": "¿El servicio de escáner a domicilio está disponible los fines de semana?",
-      "a": "Sí, con agenda previa. Los sábados hasta las 2 PM. Los domingos solo en casos de urgencia y según disponibilidad — consultar por WhatsApp con al menos 48 horas de anticipación."
+      "a": "No. El servicio a domicilio es de lunes a viernes, de 8 a. m. a 5 p. m. Sábados, domingos y festivos no hay visitas."
     },
     {
       "q": "¿Puedo usar el STL para enviarlo a cualquier laboratorio o fresadora?",

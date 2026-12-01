@@ -711,7 +711,7 @@ if (location.pathname.indexOf('/app/') !== 0) { (function () { var s = document.
               '</a>' +
               '<a href="/escaner-domicilio">' +
                 '<i class="fas fa-mobile-alt"></i>' +
-                '<span>ESCANEOS A DOMICILIO<span class="dd-sub">Norte Bogotá · 2 h hábiles</span></span>' +
+                '<span>ESCANEOS A DOMICILIO<span class="dd-sub">Toda Bogotá · STL en 2 h</span></span>' +
               '</a>' +
               '<a href="/guias-quirurgicas" style="background:rgba(0,210,255,.06);border-left:2px solid #00d2ff;">' +
                 '<i class="fas fa-crosshairs" style="color:#00d2ff"></i>' +
@@ -775,7 +775,7 @@ if (location.pathname.indexOf('/app/') !== 0) { (function () { var s = document.
               '</a>' +
               '<a href="/escaner-domicilio" class="pnav2-ped-card">' +
                 '<i class="fas fa-mobile-alt" style="color:#00FF41;font-size:1.2rem;"></i>' +
-                '<div><strong>Escaneos a Domicilio</strong><span>Norte Bogotá · 2h hábiles</span></div>' +
+                '<div><strong>Escaneos a Domicilio</strong><span>Toda Bogotá · STL en 2 h</span></div>' +
               '</a>' +
             '</div>' +
           '</div>' +
@@ -832,7 +832,7 @@ if (location.pathname.indexOf('/app/') !== 0) { (function () { var s = document.
           '<a href="/escaner-domicilio" class="pcta-card pcta-card-scan">' +
             '<i class="fas fa-mobile-alt"></i>' +
             '<span class="pcta-card-title">Escáner</span>' +
-            '<span class="pcta-card-sub">Norte Bogotá</span>' +
+            '<span class="pcta-card-sub">Toda Bogotá</span>' +
           '</a>' +
         '</div>' +
         '<button type="button" id="pcta-btn" onclick="_phdrCtaToggle(this)" aria-expanded="false">' +
@@ -1088,7 +1088,7 @@ if (location.pathname.indexOf('/app/') !== 0) { (function () { var s = document.
       '• Alineadores invisibles: planificación en 3Shape y otras herramientas, STL por etapa; también los fabricamos (solo Colombia)\n' +
       '• Guías quirúrgicas y planificación de implantes (CoDiagnostiX, exoplan, RealGuide, BlueSkyPlan), todas las marcas de implantes. PROTOCOLO: el doctor marca los sitios en el odontograma del flujo de diseño con la indicación «Planificación de implantes» y justo debajo configura la planificación y, si la quiere, la Guía Quirúrgica y envía CBCT en DICOM (sin contacto oclusal, separador de carrillo, cortes 0,5 mm ~150 micras) + escaneo intraoral de ambas arcadas con mordida; edéntulo total: doble CBCT (prótesis marcada en boca y prótesis sola). Indica el sistema de implante y, si lo tiene, Ø × largo; si no, se sugiere en la planificación. Revisamos viabilidad del CBCT, planificamos posición, profundidad e implante según la prótesis (margen de seguridad de 2 mm a estructuras) y el doctor APRUEBA o pide cambios antes de diseñar y fabricar. El apoyo de la guía (dientes, mucosa o hueso), las anillas y el guiado se definen en la planificación, no los elige el doctor al pedir.\n' +
       '• Soporte técnico XTCERA y escáner Alistar Sensa\n' +
-      '• Escaneo intraoral a domicilio: zona norte Bogotá\n' +
+      '• Escaneo intraoral a domicilio con Aidite Rapid 5: toda Bogotá, lunes a viernes; municipios aledaños según disponibilidad y viabilidad, con viáticos a cargo de la clínica. Se paga 50 % para agendar y 50 % al terminar la visita. STL casi inmediato, máximo 2 h (hasta 8 h si el operario debe atender otra urgencia)\n' +
       '• Hornos sinterizado: Dentsply Sirona, Vita, Ivoclar Programat\n\n' +
       'PÁGINAS CLAVE DEL SITIO:\n' +
       '• /diseno-remoto — landing diseño CAD remoto (anuncios)\n' +
@@ -1353,18 +1353,18 @@ if (location.pathname.indexOf('/app/') !== 0) { (function () { var s = document.
     'COTIZADOR DISEÑO': ['DESIGN QUOTE', 'ORÇAMENTO DE DESIGN'], 'Cotiza tu caso en 1 minuto': ['Quote your case in 1 minute', 'Orce seu caso em 1 minuto'],
     'DISEÑO CAD — INFO': ['CAD DESIGN — INFO', 'DESIGN CAD — INFO'], 'Exocad · 3Shape · Archivo STL': ['Exocad · 3Shape · STL file', 'Exocad · 3Shape · Arquivo STL'],
     'FRESADO & IMPRESIÓN': ['MILLING & 3D PRINTING', 'FRESAGEM & IMPRESSÃO'], 'Zirconio · Disilicato · Resina': ['Zirconia · Lithium disilicate · Resin', 'Zircônia · Dissilicato · Resina'],
-    'ESCANEOS A DOMICILIO': ['ON-SITE SCANNING', 'ESCANEAMENTO A DOMICÍLIO'], 'Norte Bogotá · 2 h hábiles': ['North Bogotá · 2 business hours', 'Norte de Bogotá · 2 h úteis'],
+    'ESCANEOS A DOMICILIO': ['ON-SITE SCANNING', 'ESCANEAMENTO A DOMICÍLIO'], 'Toda Bogotá · STL en 2 h': ['All of Bogotá · STL in 2 h', 'Toda Bogotá · STL em 2 h'],
     'CIRUGÍA GUIADA': ['GUIDED SURGERY', 'CIRURGIA GUIADA'], '🎯 Planificación digital · guía impresa · desde 4h': ['🎯 Digital planning · printed guide · from 4h', '🎯 Planejamento digital · guia impresso · a partir de 4h'],
     'Centro de Soporte': ['Support Center', 'Central de Suporte'], 'FAQs · guías · materiales': ['FAQs · guides · materials', 'FAQs · guias · materiais'],
     'Solución IA': ['AI Assistant', 'Assistente IA'], 'Gemini 2.0 · respuesta 24/7': ['Gemini · answers 24/7', 'Gemini · respostas 24/7'],
     'Diseño CAD': ['CAD Design', 'Design CAD'], 'Exocad · 3Shape · archivo STL': ['Exocad · 3Shape · STL file', 'Exocad · 3Shape · arquivo STL'],
     'Fabricación CAM': ['CAM Manufacturing', 'Fabricação CAM'], 'Zirconia · Disilicato · PMMA': ['Zirconia · Disilicate · PMMA', 'Zircônia · Dissilicato · PMMA'],
     'Flujo Lab Full': ['Full Lab Workflow', 'Fluxo Lab Completo'], 'Modelo → diseño → acabado final': ['Model → design → final finish', 'Modelo → design → acabamento final'],
-    'Escaneos a Domicilio': ['On-site Scanning', 'Escaneamento a Domicílio'], 'Norte Bogotá · 2h hábiles': ['North Bogotá · 2 business hours', 'Norte de Bogotá · 2h úteis'],
+    'Escaneos a Domicilio': ['On-site Scanning', 'Escaneamento a Domicílio'],
     'DISEÑO CAD': ['CAD DESIGN', 'DESIGN CAD'], 'HABLAR CON IA': ['TALK TO AI', 'FALAR COM IA'], 'CONTACTAR': ['CONTACT', 'CONTATO'],
     'INGRESAR': ['LOG IN', 'ENTRAR'], 'MODO CLARO': ['LIGHT MODE', 'MODO CLARO'], 'MODO OSCURO': ['DARK MODE', 'MODO ESCURO'],
     '¿Qué necesitas?': ['What do you need?', 'Do que você precisa?'], 'Completo → entrega': ['Complete → delivery', 'Completo → entrega'],
-    'Escáner': ['Scanner', 'Escâner'], 'Norte Bogotá': ['North Bogotá', 'Norte de Bogotá'],
+    'Escáner': ['Scanner', 'Escâner'], 'Toda Bogotá': ['All of Bogotá', 'Toda Bogotá'],
     'Especialistas en diseño CAD avanzado y manufactura de alta precisión para clínicas y laboratorios dentales de Colombia y México.': ['Specialists in advanced CAD design and high-precision manufacturing for dental clinics and labs in Colombia and Mexico.', 'Especialistas em design CAD avançado e manufatura de alta precisão para clínicas e laboratórios odontológicos da Colômbia e do México.'],
     '🌎 Hecho en Colombia para el mundo': ['🌎 Made in Colombia for the world', '🌎 Feito na Colômbia para o mundo'],
     'Con tecnología 🇩🇪 Alemana · 🇨🇳 China': ['With 🇩🇪 German · 🇨🇳 Chinese technology', 'Com tecnologia 🇩🇪 Alemã · 🇨🇳 Chinesa'],
