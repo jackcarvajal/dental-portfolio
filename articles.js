@@ -2,10 +2,192 @@
    PRODIGY — Base de artículos técnicos
    Para agregar un artículo manualmente: copia un objeto del array
    y llena los campos. article.html lo renderiza automáticamente.
-   Última actualización automática: 2026-11-24
+   Última actualización automática: 2026-12-02
    ============================================================ */
 
 var ARTICLES = [
+
+/* ─────────────────────────────────────────────────── */
+{
+  "id": "barras-implantosoportadas-cad-2026-12-02-3284",
+  "titulo": "Diseño CAD de barras sobre implantes para prótesis completas e híbridas",
+  "titulo_seo": "Diseno CAD de barras sobre implantes para protesis hibridas",
+  "subtitulo": "Evaluación de la evidencia científica sobre el ajuste, la precisión digital y los materiales en estructuras implantosoportadas.",
+  "categoria": "implantologia",
+  "chip": "Barras CAD",
+  "fecha": "2026-12-02",
+  "lectura": "8 min",
+  "vistas": "0",
+  "emoji": "🔬",
+  "grad": "grad-4",
+  "og_img": "",
+  "img_credit": "",
+  "img_link": "",
+  "autor": "Alejandro Carvajal",
+  "instagram": "jackcarvajal",
+  "contenido": [
+    {
+      "t": "p",
+      "c": "La rehabilitación de arcadas totalmente edéntulas mediante prótesis implantosoportadas representa un desafío clínico debido a la complejidad de la toma de impresiones y la necesidad de lograr un ajuste pasivo óptimo en estructuras extensas (Wulfman et al., 2020). Los sistemas de diseño asistido por computadora (CAD) y fabricación asistida por computadora (CAM) han transformado la confección de estas estructuras, permitiendo comparar el desempeño clínico y biomecánico frente a las técnicas convencionales de colado por cera perdida (Mello et al., 2019)."
+    },
+    {
+      "t": "h2",
+      "c": "Precisión y técnicas de fabricación en estructuras sobre implantes"
+    },
+    {
+      "t": "p",
+      "c": "La literatura científica ha evaluado minuciosamente las diferencias en el ajuste marginal y la precisión entre los métodos sustractivos y aditivos, así como la eficacia de los escáneres intraorales en arcadas completas (Thakur et al., 2023; Wulfman et al., 2020). La integración de flujos de trabajo digitales busca minimizar las discrepancias tridimensionales que pueden comprometer la estabilidad a largo plazo del implante y del hueso periimplantario."
+    },
+    {
+      "t": "list",
+      "items": [
+        "Escaneo digital en arcadas totalmente edéntulas limitado por la escasez de índices anatómicos y la gran superficie (Wulfman et al., 2020).",
+        "Comparación de ajuste marginal entre impresión 3D aditiva y manufactura sustractiva (Thakur et al., 2023).",
+        "Evaluación del desajuste vertical marginal mediante sistemas CAD/CAM frente a técnicas convencionales (Mello et al., 2019).",
+        "Análisis de la interfase de ajuste y desajuste rotacional en pilares y estructuras de zirconia en comparación con metales (Abduo y Yin, 2019).",
+        "Uso de titanio fresado y tecnologías de sinterización directa por láser de metal (DMLS) para prótesis híbridas (Deeban, 2024)."
+      ]
+    },
+    {
+      "t": "h2",
+      "c": "Materiales y métodos de manufactura: Titanio vs Zirconia"
+    },
+    {
+      "t": "p",
+      "c": "La selección del material para las estructuras protésicas influye directamente en el comportamiento biomecánico. Las revisiones sistemáticas y metaanálisis han analizado el comportamiento de las estructuras de zirconia personalizada en comparación con las metálicas, evidenciando variables críticas en la interfase de conexión (Abduo y Yin, 2019). Asimismo, el uso de titanio mediante fresado CAD/CAM y DMLS demuestra alternativas viables para la confección de sobredentaduras y prótesis híbridas (Deeban, 2024)."
+    },
+    {
+      "t": "table",
+      "headers": [
+        "Estudio y Autor",
+        "Enfoque Metodológico",
+        "Materiales / Sistemas Evaluados"
+      ],
+      "rows": [
+        [
+          "Mello et al., 2019",
+          "Revisión sistemática y metaanálisis",
+          "Zirconia, disilicato de litio monolítico y aleaciones metálicas (CAD/CAM vs convencional)"
+        ],
+        [
+          "Abduo y Yin, 2019",
+          "Revisión sistemática y metaanálisis",
+          "Estructuras y pilares de zirconia vs metales"
+        ],
+        [
+          "Flügge et al., 2018",
+          "Revisión sistemática y metaanálisis",
+          "Precisión de técnicas de impresión convencional vs digital para prótesis sobre implantes"
+        ]
+      ]
+    },
+    {
+      "t": "h2",
+      "c": "Evaluación del ajuste y consideraciones clínicas"
+    },
+    {
+      "t": "p",
+      "c": "El éxito a largo plazo de las estructuras sobre implantes depende de la precisión en la transferencia de la posición de los implantes. La literatura destaca que la impresión digital para arcadas completas aún presenta retos metodológicos que requieren una cuidadosa evaluación clínica (Wulfman et al., 2020). Por otra parte, la exactitud de las técnicas de impresión digital frente a las convencionales ha sido objeto de extensos análisis en estudios in vitro e in vivo (Flügge et al., 2018)."
+    },
+    {
+      "t": "h2",
+      "c": "Conclusión basada en evidencia"
+    },
+    {
+      "t": "p",
+      "c": "La evolución de los flujos digitales en prostodoncia sobre implantes ofrece alternativas predecibles, siempre y cuando se consideren las limitaciones actuales en la captura de datos de arcadas completas y el comportamiento de los materiales seleccionados (Wulfman et al., 2020; Thakur et al., 2023)."
+    },
+    {
+      "t": "quote",
+      "c": "La evidencia actual demuestra que los sistemas CAD/CAM y las tecnologías de fabricación sustractiva y aditiva ofrecen alternativas con alta precisión para las estructuras implantosoportadas, requiriendo un control riguroso del flujo de trabajo clínico.",
+      "author": "Mello et al., Int J Prosthodont, 2019"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué desafíos presenta el escaneo digital en arcadas totalmente edéntulas?",
+      "a": "El escaneo de arcadas completamente edéntulas es complejo debido a la gran superficie a escanear y la ausencia de puntos de referencia anatómicos estables (Wulfman et al., 2020)."
+    },
+    {
+      "q": "¿Cómo se comparan los sistemas CAD/CAM con las técnicas convencionales en el ajuste marginal?",
+      "a": "Los estudios demuestran que los sistemas CAD/CAM permiten fabricar estructuras con niveles de ajuste clínico aceptables, comparables o superiores a los métodos tradicionales de cera perdida (Mello et al., 2019)."
+    }
+  ],
+  "referencias": [
+    {
+      "autores": "Wulfman C, Naveau A, Rignon-Bret C.",
+      "titulo": "Digital scanning for complete-arch implant-supported restorations: A systematic review",
+      "revista": "J Prosthet Dent",
+      "año": "2020",
+      "vol": "124",
+      "num": "2",
+      "pags": "161-167",
+      "doi": "10.1016/j.prosdent.2019.06.014",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/31757443/",
+      "verificada": true
+    },
+    {
+      "autores": "Thakur J, Parlani S, Shivakumar S, Jajoo K.",
+      "titulo": "Accuracy of marginal fit of an implant-supported framework fabricated by 3D printing versus subtractive manufacturing technique: A systematic review and meta-analysis",
+      "revista": "J Prosthet Dent",
+      "año": "2023",
+      "vol": "129",
+      "num": "2",
+      "pags": "301-309",
+      "doi": "10.1016/j.prosdent.2021.05.010",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/34147238/",
+      "verificada": true
+    },
+    {
+      "autores": "Abduo J, Yin L.",
+      "titulo": "Fits of Implant Zirconia Custom Abutments and Frameworks: A Systematic Review and Meta-Analyses",
+      "revista": "Int J Oral Maxillofac Implants",
+      "año": "2019",
+      "vol": "34",
+      "num": "1",
+      "pags": "99–114",
+      "doi": "10.11607/jomi.6657",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30282084/",
+      "verificada": true
+    },
+    {
+      "autores": "Mello CC, Lemos CAA, de Luna Gomes JM, Verri FR, Pellizzer EP.",
+      "titulo": "CAD/CAM vs Conventional Technique for Fabrication of Implant-Supported Frameworks: A Systematic Review and Meta-analysis of In Vitro Studies",
+      "revista": "Int J Prosthodont",
+      "año": "2019",
+      "vol": "32",
+      "num": "2",
+      "pags": "182-192",
+      "doi": "10.11607/ijp.5616",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30856643/",
+      "verificada": true
+    },
+    {
+      "autores": "Deeban Y.",
+      "titulo": "Effectiveness of CAD-CAM Milled Versus DMLS Titanium Frameworks for Hybrid Denture Prosthesis: A Narrative Review",
+      "revista": "J Funct Biomater",
+      "año": "2024",
+      "vol": "15",
+      "num": "12",
+      "pags": "",
+      "doi": "10.3390/jfb15120376",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/39728176/",
+      "verificada": true
+    },
+    {
+      "autores": "Flügge T, van der Meer WJ, Gonzalez BG, Vach K, Wismeijer D, Wang P.",
+      "titulo": "The accuracy of different dental impression techniques for implant-supported dental prostheses: A systematic review and meta-analysis",
+      "revista": "Clin Oral Implants Res",
+      "año": "2018",
+      "vol": "29 Suppl 16",
+      "num": "",
+      "pags": "374-392",
+      "doi": "10.1111/clr.13273",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30328182/",
+      "verificada": true
+    }
+  ]
+},
 
 /* ─────────────────────────────────────────────────── */
 {
