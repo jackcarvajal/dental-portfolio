@@ -30,14 +30,14 @@ const FRASES = {
     tiktok: 'los vi en TikTok', youtube: 'los vi en YouTube', linkedin: 'los vi en LinkedIn',
     web: 'vi su página web', tarjeta: 'vi su tarjeta', volante: 'vi su volante', qr: 'escaneé su código QR',
     correo: 'recibí su correo', referido: 'me recomendaron con ustedes', evento: 'los conocí en un evento',
-    nfc: 'toqué el mini escáner que me dejaron',
+    nfc: 'toqué el mini escáner que me dejaron', apertura: 'vi su precio de apertura',
   },
   en: {
     google: 'I found you on Google', instagram: 'I saw you on Instagram', facebook: 'I saw you on Facebook',
     tiktok: 'I saw you on TikTok', youtube: 'I saw you on YouTube', linkedin: 'I saw you on LinkedIn',
     web: 'I saw your website', tarjeta: 'I saw your card', volante: 'I saw your flyer', qr: 'I scanned your QR code',
     correo: 'I got your email', referido: 'I was referred to you', evento: 'we met at an event',
-    nfc: 'I tapped the mini scanner you left me',
+    nfc: 'I tapped the mini scanner you left me', apertura: 'I saw your opening price',
   },
 };
 

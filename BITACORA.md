@@ -9,6 +9,12 @@
 
 ---
 
+## 2026-12-02 (g) — Precio de apertura para clínicas nuevas · /wa/apertura · fotos JPG alteradas en el disco
+
+- 💡 Informe «Precios de laboratorio por ciudad» (Claude Docs, privado): Barranquilla (Kevin Díaz, Fábrica de Sonrisas) es el piso del mercado. Precio de apertura propuesto para clínicas nuevas (hasta 31-mar-2027 o 3 casos): zirconio 190/230/260 mil, disilicato inyectado 200 y fresado 250 mil, carilla estratificada 230 mil, corona Ti-Base 290 mil. NO está en flujo-lab ni en la lista: va por WhatsApp (pieza y mensajes en `Descargas\apertura-prodigy\`).
+- 🟡 functions/wa/[[fuente]].js: frase «vi su precio de apertura» para /wa/apertura (y en inglés). Los clics salen en app/editar-links.html con fuente «apertura».
+- 🔴 Las 91 fotos JPG del repo (assets/catalogo, og-*.jpg, alejandro-carvajal.jpg…) estaban ALTERADAS en el disco con el texto «I am Sorry !!!!» en la esquina inferior izquierda; también `hoja-videos.jpg` (sin versionar). La web y el repo estaban bien (nunca se subieron). Se devolvieron las originales con `git restore`; las alteradas quedaron en `temporal/fotos-alteradas-2026-12-02/`. Causa sin confirmar (posible relación con el malware del 1-dic). PNG y WebP intactos; repos de Alejandro y BSS sin cambios. Nunca hacer `git add` de imágenes sin mirarlas.
+
 ## 2026-12-02 (f) — Precios de laboratorio ajustados con la comparativa de 8 laboratorios
 
 - 💡 Alejandro autorizó fijar los pendientes «con valores bajos sin perder dinero» y recordó «nada es gratis» (anillas, Ti-Base y componentes los envía el odontólogo o se cobran). Base: comparativa con Diamond, Star Dental, Ares, Fábrica de Sonrisas, CDR, Christian Castro, Kelly Vargas y Sindekar (Excel en `temporal/competencia/`, gitignored).
