@@ -9,6 +9,12 @@
 
 ---
 
+## 2026-12-02 (d) — Planes de créditos de PRODIGY iguales a los de Alejandro · listas en inglés (USD)
+
+- 🟡 en/global-design, en/zirconia-crowns, en/surgical-guides, en/dental-aligners: planes Bronze 50 créditos US$600 · Silver 100 US$1,100 · Gold 200 US$2,000 · Platinum 500 US$4,500 (antes 50 $500 / 100 $950 / 250 $2,250), corona sobre implante o pilar = 1,5 créditos, planes de modelos 50/100/200 por US$175/300/500 (decisión de Alejandro: «los planes de diseño serían iguales»). Fuente: tabla `creditos_planes` (solo tiene filas de alejandrocadcam).
+- 🟡 Listas en inglés y USD: Alejandro https://claude.ai/artifact/6B6Guh9kCqSrLLGc8YjN42 · PRODIGY https://claude.ai/artifact/82Qm35AZU7wJ7SdaoPMQ5u.
+- 🔴 Pendiente decisión: precios USD de coronas terminadas (zirconio/e.max) y pago 50/50 de en/faq e índice /en frente a la política del 21-nov (primer pedido 100 %).
+
 ## 2026-12-02 (c) — Listas de precios: modelos impresos y escaneo Aidite · video de la híbrida sería de Horus 3D
 
 - 🟡 Lista PRODIGY: la lámina 14 pasó de «Modelos y fresado» a «Modelos impresos» (3 fotos libres acreditadas, Pexels/Unsplash). «Escaneo digital» ahora con fotos del folleto del Aidite Rapid 5 (escaneo en clínica con paciente, revisión en pantalla, escáner en su base), sacadas del PDF sin la marca de agua. Registro en docs/REGISTRO-MEDIOS.md.
