@@ -9,6 +9,11 @@
 
 ---
 
+## 2026-12-02 (e) — Galerías simétricas (ambas webs) · planes en la lista en español
+
+- 🟡 css/galeria-real.css (PRODIGY y Alejandro, `?v=20261202a` en 15 + 17 páginas): Alejandro vio fotos y videos «asimétricos y descuadrados» (filas justificadas por proporción + videos verticales más altos mezclados con fotos). Ahora: fotos del mismo tamaño, 3 por fila (2 en tablet, 1 en celular), cada una entera en un recuadro 4:3; la última fila se centra; los videos van aparte, debajo, todos de 300 px (horizontales en su propia fila). Revisado inyectando el CSS en /en/global-design (escritorio y celular, sin scroll horizontal).
+- 🟡 Listas de precios: planes de créditos (en USD) también en la lista en español de PRODIGY; galerías de las 5 presentaciones con fondo parejo detrás de cada foto.
+
 ## 2026-12-02 (d) — Planes de créditos de PRODIGY iguales a los de Alejandro · listas en inglés (USD)
 
 - 🟡 en/global-design, en/zirconia-crowns, en/surgical-guides, en/dental-aligners: planes Bronze 50 créditos US$600 · Silver 100 US$1,100 · Gold 200 US$2,000 · Platinum 500 US$4,500 (antes 50 $500 / 100 $950 / 250 $2,250), corona sobre implante o pilar = 1,5 créditos, planes de modelos 50/100/200 por US$175/300/500 (decisión de Alejandro: «los planes de diseño serían iguales»). Fuente: tabla `creditos_planes` (solo tiene filas de alejandrocadcam).
