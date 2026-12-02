@@ -799,6 +799,7 @@ Verificado en vivo: `_dmarc.prodigylabdental.com` = `v=DMARC1; p=quarantine; rua
 | 3 | Foto tuya en PC con Exocad | nosotros.html, diseno-cad | 🟡 |
 | 4 | Antes/después: STL crudo vs. diseño | diseno-remoto, diseno-cad | 🟡 |
 | 5 | Foto del laboratorio/taller | nosotros.html | 🟢 |
+| 6 | ⏳ (2-dic-2026) 6 capturas limpias de exocad, una por tarjeta de «Tipos de diseño disponibles»: corona/inlay · carillas · puente · guía quirúrgica (exoplan) · pilar sobre implante · full arch/DSD. Reemplazan los íconos (corona, diamante, emoji) que Alejandro ve «infantiles». Por ahora se dejan los íconos. | diseno-remoto (PRODIGY y Alejandro) | 🟡 |
 
 ---
 
