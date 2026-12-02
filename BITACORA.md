@@ -9,6 +9,14 @@
 
 ---
 
+## 2026-12-02 — Garantía Lab Full (cláusulas de Tecno Ceramic) · fresado ≠ Lab Full · contraste heros de escaneo
+
+- 🟡 terminos-y-legal: fresado = pieza fresada y sinterizada SIN terminar (más rápida); reclamo 12 h Bogotá / 24 h nacional (antes decía 15 días en la misma sección: contradicción). Lab Full: tiempos (zirconio terminado 3 días hábiles, desde 2 según disponibilidad), garantía 1 año coronas/puentes, 6 meses carillas/PMMA/resinas, placas solo a la entrega, reclamo 15 días (24 h golpes de envío) y exclusiones copiadas de Tecno Ceramic (color tras cementar, sin prueba de estructura en 4+ u/barras/full arch, análogo/scan body/transfer, golpes, espesores, controles).
+- 🟡 preguntas (FAQ y JSON-LD) y chatbot (js/header.js, ?v=20261202a en 104 refs) con la misma regla.
+- 🟡 escaneo-fotogrametria (.phero opacidad .32 + sombra) y escaner-domicilio (.hero-fx-capa opacidad .5 + sombra): contraste del texto sobre el fondo animado. Sin captura (navegador bloqueado en la sesión).
+- 💡 Hallazgo de precios: en la BD `catalogo` solo hay filas de flujo «fresado» (zirconio 55–115 mil sin terminar); flujo-lab usa la tabla fija del código (zirconia 185–225 mil, disilicato 265 mil); calculadora-fresado muestra precios de pieza terminada (180/220 mil) bajo el nombre «fresado» y app/client-panel tiene otra tabla. 🔴 Pendiente unificar con Alejandro (propuesta: zirconio monolítico 220, multicapa 250–280, disilicato 280, férula 150 — solo Lab Full).
+- 🔴 Pendiente decisión: tiempo de zirconio en flujo-fresado/flujo-lab/index/calculadora (el estimador de flujo-fresado está dentro de calcularTotal(), intocable sin OK).
+
 ## 2026-12-01 (d) — Escaneo a domicilio: condiciones únicas en todo el sitio
 
 - ✅ Decisión de Alejandro: toda Bogotá (municipios aledaños según disponibilidad y viabilidad, viáticos a cargo de la clínica), lunes a viernes, pago 50 % para agendar + 50 % al terminar la visita, STL casi inmediato y máximo 2 h (hasta 8 h si el operario tiene otra urgencia). /escaner-domicilio: zonas (5 tarjetas), pasos, tarifas (50/50: 60/140/90 mil), formulario (zonas nuevas, sábado bloqueado), políticas, FAQ y JSON-LD (offer ya no en «price 0»). Se quitó el «$60.000» que contradecía las tarjetas y «planes sin costo de domicilio» (→ tarifa preferencial). Alineados: portada (STL 24 h → 2 h), menú y bot (header.js ?v=20261201a en 104 páginas), preguntas, soporte (+ i18n), nosotros, diseno-remoto, fotogrametría, blog de carillas y el artículo del escáner (Trios 5 → Rapid 5, sin sábados). Solo PRODIGY (Alejandro no tiene escaneo). SW prodigy-v79.
