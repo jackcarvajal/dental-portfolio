@@ -24,9 +24,13 @@ nuevo, anótalo aquí: origen, permiso y crédito. Si no se sabe el origen, no s
 | `assets/alineadores/alineador-pulido-*` | Helia Ghaharian, Pexels | Pexels | /alineadores-cad |
 | `assets/alineadores/alineador-colocacion-*` | Arvind Philomin, Pexels | Pexels | /alineadores (Alejandro) |
 | `assets/alineadores/alineador-transparente-*` | Roberto Junior, Pexels | Pexels | Sin uso por ahora |
-| Escáner intraoral Dentsply Sirona Primescan («Dentsply Sirona Primescan intraoral scanner 02.jpg», Wikimedia Commons) | Викидим | CC BY 4.0: uso comercial libre **con crédito obligatorio** (autor + licencia en el pie) | Lista de precios PRODIGY 2026 (presentación), lámina «Escaneo digital». Es un escáner de otra marca: siempre rotulado «referencia» |
-| Odontólogo revisando la boca en pantalla (pexels.com/photo/6812508) | Pavel Danilyuk, Pexels | Pexels | Lista de precios PRODIGY 2026, «Escaneo digital» |
-| Planificación con tomografía en tableta (unsplash.com/photos/VckdJzo7ig0) | Quang Tri Nguyen, Unsplash | Unsplash: uso comercial libre | Lista de precios PRODIGY 2026, «Escaneo digital» |
+| Escáner intraoral Dentsply Sirona Primescan («Dentsply Sirona Primescan intraoral scanner 02.jpg», Wikimedia Commons) | Викидим | CC BY 4.0: uso comercial libre **con crédito obligatorio** (autor + licencia en el pie) | Sin uso desde el 2-dic-2026 (la lámina «Escaneo digital» pasó a fotos del Aidite) |
+| Odontólogo revisando la boca en pantalla (pexels.com/photo/6812508) | Pavel Danilyuk, Pexels | Pexels | Sin uso desde el 2-dic-2026 |
+| Planificación con tomografía en tableta (unsplash.com/photos/VckdJzo7ig0) | Quang Tri Nguyen, Unsplash | Unsplash: uso comercial libre | Sin uso desde el 2-dic-2026 |
+| Modelos de trabajo impresos en resina gris (pexels.com/photo/33800640) | Tarik Bayram, Pexels | Pexels | Lista de precios PRODIGY 2026, lámina «Modelos impresos» |
+| Arcada impresa con sus coronas (pexels.com/photo/33748060, recortada) | Tarik Bayram, Pexels | Pexels | Lista de precios PRODIGY 2026, «Modelos impresos» |
+| Modelo impreso con troquel y corona (unsplash.com/photos/J87k3AIxC_w) | Quang Tri Nguyen, Unsplash | Unsplash: uso comercial libre | Listas de precios PRODIGY («Modelos impresos») y Alejandro COP/USD («Modelos») |
+| Escaneo en clínica con paciente, revisión en pantalla y escáner en su base (folleto «AIDITE-Rapid5-Brochure.pdf», págs. 2 y 3, en `D:\CADCAM-COMPRA-2026\03-ESCANERES`) | Aidite (fabricante) | Material del fabricante del equipo que usamos; rotulado «Imagen: Aidite» | Lista de precios PRODIGY 2026, «Escaneo digital». Ver «Por confirmar» |
 | Portadas de respaldo del blog por categoría (ia, materiales, equipo) | Unsplash, enlazadas (no descargadas) | Unsplash: uso comercial libre | `article.html` (ambas). Si el autor borra la foto, la portada desaparece. Pasó con «tecnologia» en Alejandro (404): el 25-nov se cambió por una foto propia. |
 
 ## Por confirmar ⚠
@@ -34,7 +38,8 @@ nuevo, anótalo aquí: origen, permiso y crédito. Si no se sabe el origen, no s
 | Qué | Por qué |
 |---|---|
 | `assets/alineadores/alineador-fondo-*` (fondo del hero de /alineadores-cad, PRODIGY) | Sale de la antigua `Aligners-scaled.webp` de la web de Alejandro. Esa foto se retiró el 25-nov porque «parecía de banco con derechos», y después se volvió a usar como fondo, a pedido de Alejandro. Hay que confirmar de dónde salió. Si no es propia, se cambia por una de Pexels o por una foto del laboratorio. |
-| `assets/aidite-Screenshot_*.webp` (PRODIGY, /escaneo-fotogrametria) | Capturas del software del escáner Aidite (material del fabricante). Confirmar con el distribuidor que se pueden usar en la web. |
+| `assets/aidite-Screenshot_*.webp` (PRODIGY, /escaneo-fotogrametria) y las 3 fotos del folleto Aidite en la lista de precios | Material del fabricante del escáner Aidite. Confirmar con el distribuidor que se pueden usar en la web y en material comercial. |
+| `assets/videos/hibrida-impresa-encia.mp4/.webp` (PRODIGY, /impresion-3d) | 2-dic-2026: es la misma escena (guantes morados, mismos modelos) que «Protocolo Híbrido impresso … @horus3d_.mp4» de la carpeta «marca prodigy», acelerada. Parece de Horus 3D, no del laboratorio. Se quitó de las 3 listas de precios. Si no hay permiso de Horus 3D, retirarla también de /impresion-3d. |
 
 ## Música
 

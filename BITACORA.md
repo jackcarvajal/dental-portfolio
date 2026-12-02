@@ -9,6 +9,11 @@
 
 ---
 
+## 2026-12-02 (c) — Listas de precios: modelos impresos y escaneo Aidite · video de la híbrida sería de Horus 3D
+
+- 🟡 Lista PRODIGY: la lámina 14 pasó de «Modelos y fresado» a «Modelos impresos» (3 fotos libres acreditadas, Pexels/Unsplash). «Escaneo digital» ahora con fotos del folleto del Aidite Rapid 5 (escaneo en clínica con paciente, revisión en pantalla, escáner en su base), sacadas del PDF sin la marca de agua. Registro en docs/REGISTRO-MEDIOS.md.
+- 🔴 Hallazgo: `assets/videos/hibrida-impresa-encia.mp4` (/impresion-3d) es la misma escena que el video «… @horus3d_.mp4», acelerada. Se quitó de las 3 listas de precios (PRODIGY y Alejandro COP/USD). Pendiente que Alejandro confirme si hay permiso; si no, retirarlo de /impresion-3d.
+
 ## 2026-12-02 (b) — Precios Lab Full nuevos · etiquetas de fresado · aviso de Google (IP en Ads)
 
 - 🟡 flujo-lab (tabla PRECIOS, la que se usa: la BD no tiene filas «lab»): zirconia HT y Full Contour $220.000, Multilayer $280.000; disilicato separado en inyectado (Press) $220.000 y fresado (CAD) $280.000 (id nuevo `dis-cad`); férula oclusal $150.000 y placa de blanqueamiento aparte en $115.000 (id nuevo `bleach`). app/client-panel PD_PRECIOS igualado (corona zr 220/280, disilicato 220, férula PMMA 150).
