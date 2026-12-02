@@ -9,6 +9,13 @@
 
 ---
 
+## 2026-12-02 (b) — Precios Lab Full nuevos · etiquetas de fresado · aviso de Google (IP en Ads)
+
+- 🟡 flujo-lab (tabla PRECIOS, la que se usa: la BD no tiene filas «lab»): zirconia HT y Full Contour $220.000, Multilayer $280.000; disilicato separado en inyectado (Press) $220.000 y fresado (CAD) $280.000 (id nuevo `dis-cad`); férula oclusal $150.000 y placa de blanqueamiento aparte en $115.000 (id nuevo `bleach`). app/client-panel PD_PRECIOS igualado (corona zr 220/280, disilicato 220, férula PMMA 150).
+- 🟡 calculadora-fresado: los botones decían «Desde $180K/$220K…» (cifras de pieza terminada) aunque fresado está suspendido (FRESADO_COTIZAR) → ahora «Cotizar». Base sin tocar.
+- 🟡 terminos-y-legal (PRODIGY y Alejandro): en la política de cookies, aviso de que Google puede usar la IP de GA para medir y personalizar anuncios + enlace a policies.google.com/technologies/partner-sites (correo de Google Analytics, vigente 1-feb-2027). Consent Mode v2 ya estaba denegado por defecto en las dos webs.
+- 🔴 Pendiente: tiempo de zirconio en flujo-fresado/flujo-lab/index (estimador dentro de calcularTotal(), intocable sin OK) y llevar precios Lab Full a la BD.
+
 ## 2026-12-02 — Garantía Lab Full (cláusulas de Tecno Ceramic) · fresado ≠ Lab Full · contraste heros de escaneo
 
 - 🟡 terminos-y-legal: fresado = pieza fresada y sinterizada SIN terminar (más rápida); reclamo 12 h Bogotá / 24 h nacional (antes decía 15 días en la misma sección: contradicción). Lab Full: tiempos (zirconio terminado 3 días hábiles, desde 2 según disponibilidad), garantía 1 año coronas/puentes, 6 meses carillas/PMMA/resinas, placas solo a la entrega, reclamo 15 días (24 h golpes de envío) y exclusiones copiadas de Tecno Ceramic (color tras cementar, sin prueba de estructura en 4+ u/barras/full arch, análogo/scan body/transfer, golpes, espesores, controles).

@@ -664,10 +664,11 @@ if(window.ProdigyAuth){
    ════════════════════════════════════════════════════════ */
 var PRECIOS = {
   fija: [
-    { id:'zr-ht',   name:'Zirconia High T.',    price:185000, ico:'fas fa-gem',        col:'rgba(0,210,255,0.1)',    icol:'#00d2ff', variants:['T1 Ultra','T2 Standard'], note:'por unidad' },
-    { id:'zr-ml',   name:'Zirconia Multilayer', price:225000, ico:'fas fa-layer-group',col:'rgba(212,175,55,0.1)',   icol:'#D4AF37', variants:['4Y-HT','5Y-ZHT'],       note:'por unidad' },
-    { id:'zr-fc',   name:'Zirconia Full Contour',price:195000,ico:'fas fa-circle',     col:'rgba(148,163,184,0.1)', icol:'#94a3b8', variants:['Posterior','Anterior'],   note:'por unidad' },
-    { id:'dis',     name:'Disilicato (e.max)',   price:265000, ico:'fas fa-star',       col:'rgba(217,70,166,0.1)',   icol:'#D946A6', variants:['Press','CAD'],           note:'por unidad' },
+    { id:'zr-ht',   name:'Zirconia High T.',    price:220000, ico:'fas fa-gem',        col:'rgba(0,210,255,0.1)',    icol:'#00d2ff', variants:['T1 Ultra','T2 Standard'], note:'por unidad' },
+    { id:'zr-ml',   name:'Zirconia Multilayer', price:280000, ico:'fas fa-layer-group',col:'rgba(212,175,55,0.1)',   icol:'#D4AF37', variants:['4Y-HT','5Y-ZHT'],       note:'por unidad' },
+    { id:'zr-fc',   name:'Zirconia Full Contour',price:220000,ico:'fas fa-circle',     col:'rgba(148,163,184,0.1)', icol:'#94a3b8', variants:['Posterior','Anterior'],   note:'por unidad' },
+    { id:'dis',     name:'Disilicato inyectado (e.max Press)', price:220000, ico:'fas fa-star', col:'rgba(217,70,166,0.1)', icol:'#D946A6', variants:['Corona','Carilla','Incrustación'], note:'por unidad' },
+    { id:'dis-cad', name:'Disilicato fresado (e.max CAD)',   price:280000, ico:'fas fa-star', col:'rgba(217,70,166,0.1)', icol:'#D946A6', variants:['Corona','Carilla','Incrustación'], note:'por unidad' },  // 2-dic-2026: Press y CAD con precio distinto (Alejandro)
     { id:'pmma',    name:'PMMA Provisional',     price:90000,  ico:'fas fa-clock',      col:'rgba(100,116,139,0.1)', icol:'#94a3b8', variants:['Temporal','Largo plazo'], note:'por unidad' },
     { id:'mc',      name:'Metal-Cerámica',        price:155000, ico:'fas fa-cog',        col:'rgba(148,163,184,0.1)', icol:'#94a3b8', variants:['Ni-Cr','Co-Cr'],         note:'por unidad' },
     { id:'metal',   name:'Metal Solo',            price:115000, ico:'fas fa-ring',       col:'rgba(100,116,139,0.15)',icol:'#94a3b8', variants:['Colado','Fresado'],       note:'por unidad' },
@@ -682,7 +683,8 @@ var PRECIOS = {
   impresion: [
     { id:'mod-g',   name:'Modelo Geller',          price:82000,  ico:'fas fa-cube',       col:'rgba(0,255,65,0.08)',  icol:'#4ade80', variants:['Arcada compl.','Sextante'],note:'por arcada' },
     { id:'mod-e',   name:'Modelo de Estudio',      price:57000,  ico:'fas fa-cube',       col:'rgba(0,210,255,0.08)', icol:'#00d2ff', variants:['Base plana','Articulado'], note:'por arcada' },
-    { id:'fer',     name:'Férula / Retenedor',     price:115000, ico:'fas fa-shield-alt', col:'rgba(148,163,184,0.1)',icol:'#94a3b8', variants:['Oclusal','Bleaching'],     note:'por arcada' },
+    { id:'fer',     name:'Férula oclusal',         price:150000, ico:'fas fa-shield-alt', col:'rgba(148,163,184,0.1)',icol:'#94a3b8', variants:['Superior','Inferior'],     note:'por arcada' },
+    { id:'bleach',  name:'Placa de blanqueamiento', price:115000, ico:'fas fa-shield-alt', col:'rgba(148,163,184,0.1)',icol:'#94a3b8', variants:['Superior','Inferior'],     note:'por arcada' },  // 2-dic-2026: férula a 150 mil; blanqueamiento sigue en 115 mil (por decidir)
     { id:'base3d',  name:'Base de prótesis 3D',    price:143000, ico:'fas fa-print',      col:'rgba(217,70,166,0.1)', icol:'#D946A6', variants:['Arcada sup.','Arcada inf.'],note:'por base' },
     // Escaneo de modelo físico en el laboratorio (24-nov-2026, tabla aprobada; referencia Sindekar)
     { id:'esc-mod', name:'Escaneo de modelo',      price:15000,  ico:'fas fa-camera',     col:'rgba(0,210,255,0.08)', icol:'#00d2ff', variants:['Superior','Inferior','Mordida'], note:'por modelo' },
