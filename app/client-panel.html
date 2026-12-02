@@ -1477,11 +1477,11 @@ async function cancelarPedido(id, codigo) {
 
 /* ── NUEVO PEDIDO ONLINE — pedidos_doctor ───────────────────── */
 const PD_PRECIOS = {
-    corona:      {'zirconio-mono':220000,'zirconio-multi':280000,'disilicato':220000,'pmma':90000,'resina3d':70000},
+    corona:      {'zirconio-mono':220000,'zirconio-multi':280000,'disilicato':220000,'pmma':60000,'resina3d':70000},
     carilla:     {'disilicato':220000,'zirconio-multi':200000,'pmma':100000},
     puente:      {'zirconio-mono':480000,'zirconio-multi':560000,'disilicato':600000},
-    modelo:      {'resina3d':60000,'pmma':80000},
-    provisional: {'pmma':90000,'resina3d':70000},
+    modelo:      {'resina3d':35000,'pmma':80000},   // 2-dic-2026: modelo impreso 60 → 35 mil y PMMA 90 → 60 mil (igual que flujo-lab)
+    provisional: {'pmma':60000,'resina3d':70000},
     dsd:         {'digital':160000},
     ferula:      {'pmma':150000,'resina3d':90000},
 };

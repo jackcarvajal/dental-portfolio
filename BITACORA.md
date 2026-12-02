@@ -9,6 +9,14 @@
 
 ---
 
+## 2026-12-02 (f) — Precios de laboratorio ajustados con la comparativa de 8 laboratorios
+
+- 💡 Alejandro autorizó fijar los pendientes «con valores bajos sin perder dinero» y recordó «nada es gratis» (anillas, Ti-Base y componentes los envía el odontólogo o se cobran). Base: comparativa con Diamond, Star Dental, Ares, Fábrica de Sonrisas, CDR, Christian Castro, Kelly Vargas y Sindekar (Excel en `temporal/competencia/`, gitignored).
+- 🟡 flujo-lab.html: provisional PMMA 90 → 60 mil · modelo de estudio 57 → 35 mil · placa de blanqueamiento 115 → 45 mil · prótesis total y parcial acrílica → «Cotizar» (se tercerizan; 369/287 mil quedaban por debajo de Diamond) · prótesis impresa 3D: nota «caracterizada $560.000». app/client-panel.html (PD_PRECIOS): PMMA 60 mil, modelo impreso 35 mil.
+- 🟡 flujo-impresion.html: el bloque de guías decía «Diseño + Guía Impresa» con precios de solo diseño (guía 1 implante $180.000 frente a $380.000 impresa) → ahora «Diseño de la guía (impresión, anillas y pines aparte)». docs/PROTOCOLO-WHATSAPP.md: provisional PMMA $60.000.
+- ✅ Lista de precios PRODIGY (presentación, versión 23): lo anterior + pilar de zirconio para Ti-Base $150.000 · full arch en zirconio desde $4.800.000 · fila «Barra CAD/CAM» quitada (está en Estructuras) · híbrida completa Co-Cr desde $2.400.000 / Ti desde $2.900.000 · guía 6+ implantes desde $830.000 · opacado de pilar $15.000 · nuevos: prueba en resina $10.000, modelo con encía removible $40.000, guía de preparación $60.000, guía de posición $55.000, guía gingival (hasta 6 dientes) $150.000, placa blanda $45.000. Lista en inglés: coronas US$95 / 120 / 95 / 120 / provisional US$40.
+- 🔴 Pendiente: la web /guias-quirurgicas dice «Anillas Neodent incluidas» (meta, hero, cifra) → contradice «nada es gratis»; otras tablas viejas (PROTOCOLO-WHATSAPP «Fresado CAD/CAM», client-panel carilla/puente) no siguen la lista.
+
 ## 2026-12-02 (e) — Galerías simétricas (ambas webs) · planes en la lista en español
 
 - 🟡 css/galeria-real.css (PRODIGY y Alejandro, `?v=20261202a` en 15 + 17 páginas): Alejandro vio fotos y videos «asimétricos y descuadrados» (filas justificadas por proporción + videos verticales más altos mezclados con fotos). Ahora: fotos del mismo tamaño, 3 por fila (2 en tablet, 1 en celular), cada una entera en un recuadro 4:3; la última fila se centra; los videos van aparte, debajo, todos de 300 px (horizontales en su propia fila). Revisado inyectando el CSS en /en/global-design (escritorio y celular, sin scroll horizontal).

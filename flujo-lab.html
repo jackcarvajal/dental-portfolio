@@ -669,7 +669,7 @@ var PRECIOS = {
     { id:'zr-fc',   name:'Zirconia Full Contour',price:220000,ico:'fas fa-circle',     col:'rgba(148,163,184,0.1)', icol:'#94a3b8', variants:['Posterior','Anterior'],   note:'por unidad' },
     { id:'dis',     name:'Disilicato inyectado (e.max Press)', price:220000, ico:'fas fa-star', col:'rgba(217,70,166,0.1)', icol:'#D946A6', variants:['Corona','Carilla','Incrustación'], note:'por unidad' },
     { id:'dis-cad', name:'Disilicato fresado (e.max CAD)',   price:280000, ico:'fas fa-star', col:'rgba(217,70,166,0.1)', icol:'#D946A6', variants:['Corona','Carilla','Incrustación'], note:'por unidad' },  // 2-dic-2026: Press y CAD con precio distinto (Alejandro)
-    { id:'pmma',    name:'PMMA Provisional',     price:90000,  ico:'fas fa-clock',      col:'rgba(100,116,139,0.1)', icol:'#94a3b8', variants:['Temporal','Largo plazo'], note:'por unidad' },
+    { id:'pmma',    name:'PMMA Provisional',     price:60000,  ico:'fas fa-clock',      col:'rgba(100,116,139,0.1)', icol:'#94a3b8', variants:['Temporal','Largo plazo'], note:'por unidad' },  // 2-dic-2026: 90 → 60 mil (Star 60, Diamond 65–70, Castro 70; costo Sindekar 30–50)
     { id:'mc',      name:'Metal-Cerámica',        price:155000, ico:'fas fa-cog',        col:'rgba(148,163,184,0.1)', icol:'#94a3b8', variants:['Ni-Cr','Co-Cr'],         note:'por unidad' },
     { id:'metal',   name:'Metal Solo',            price:115000, ico:'fas fa-ring',       col:'rgba(100,116,139,0.15)',icol:'#94a3b8', variants:['Colado','Fresado'],       note:'por unidad' },
   ],
@@ -682,9 +682,9 @@ var PRECIOS = {
   ],
   impresion: [
     { id:'mod-g',   name:'Modelo Geller',          price:82000,  ico:'fas fa-cube',       col:'rgba(0,255,65,0.08)',  icol:'#4ade80', variants:['Arcada compl.','Sextante'],note:'por arcada' },
-    { id:'mod-e',   name:'Modelo de Estudio',      price:57000,  ico:'fas fa-cube',       col:'rgba(0,210,255,0.08)', icol:'#00d2ff', variants:['Base plana','Articulado'], note:'por arcada' },
+    { id:'mod-e',   name:'Modelo de Estudio',      price:35000,  ico:'fas fa-cube',       col:'rgba(0,210,255,0.08)', icol:'#00d2ff', variants:['Base plana','Articulado'], note:'por arcada' },  // 2-dic-2026: 57 → 35 mil
     { id:'fer',     name:'Férula oclusal',         price:150000, ico:'fas fa-shield-alt', col:'rgba(148,163,184,0.1)',icol:'#94a3b8', variants:['Superior','Inferior'],     note:'por arcada' },
-    { id:'bleach',  name:'Placa de blanqueamiento', price:115000, ico:'fas fa-shield-alt', col:'rgba(148,163,184,0.1)',icol:'#94a3b8', variants:['Superior','Inferior'],     note:'por arcada' },  // 2-dic-2026: férula a 150 mil; blanqueamiento sigue en 115 mil (por decidir)
+    { id:'bleach',  name:'Placa de blanqueamiento', price:45000,  ico:'fas fa-shield-alt', col:'rgba(148,163,184,0.1)',icol:'#94a3b8', variants:['Superior','Inferior'],     note:'por arcada' },  // 2-dic-2026: férula 150 mil; blanqueamiento 115 → 45 mil (Star 50, Diamond 60)
     { id:'base3d',  name:'Base de prótesis 3D',    price:143000, ico:'fas fa-print',      col:'rgba(217,70,166,0.1)', icol:'#D946A6', variants:['Arcada sup.','Arcada inf.'],note:'por base' },
     // Escaneo de modelo físico en el laboratorio (24-nov-2026, tabla aprobada; referencia Sindekar)
     { id:'esc-mod', name:'Escaneo de modelo',      price:15000,  ico:'fas fa-camera',     col:'rgba(0,210,255,0.08)', icol:'#00d2ff', variants:['Superior','Inferior','Mordida'], note:'por modelo' },
@@ -703,9 +703,10 @@ var PRECIOS = {
     { id:'gq-dent',  name:'Guía de desgaste',      price:225000, ico:'fas fa-eraser',     col:'rgba(0,210,255,0.08)', icol:'#00d2ff', variants:['Reducción oclusal'],       note:'por guía' },
   ],
   removible: [
-    { id:'prot-t',  name:'Prótesis Total acrílica',price:369000, ico:'fas fa-teeth',      col:'rgba(212,175,55,0.1)', icol:'#D4AF37', variants:['Sup.','Inf.','Bimaxilar'], note:'por prótesis' },
-    { id:'prot-p',  name:'Prótesis Parcial acríl.',price:287000, ico:'fas fa-teeth-open', col:'rgba(0,210,255,0.08)', icol:'#00d2ff', variants:['Sup.','Inf.'],              note:'por prótesis' },
-    { id:'prot-3d', name:'Prótesis Impresa 3D',    price:451000, ico:'fas fa-print',      col:'rgba(0,255,65,0.08)',  icol:'#4ade80', variants:['Total','Parcial'],          note:'por prótesis' },
+    // 2-dic-2026: la prótesis acrílica convencional se terceriza → se cotiza (nunca por debajo de Diamond: total 550–850 mil, parcial 350–450 mil)
+    { id:'prot-t',  name:'Prótesis Total acrílica',price:0,      ico:'fas fa-teeth',      col:'rgba(212,175,55,0.1)', icol:'#D4AF37', variants:['Sup.','Inf.','Bimaxilar'], note:'cotizar', quote:true },
+    { id:'prot-p',  name:'Prótesis Parcial acríl.',price:0,      ico:'fas fa-teeth-open', col:'rgba(0,210,255,0.08)', icol:'#00d2ff', variants:['Sup.','Inf.'],              note:'cotizar', quote:true },
+    { id:'prot-3d', name:'Prótesis Impresa 3D',    price:451000, ico:'fas fa-print',      col:'rgba(0,255,65,0.08)',  icol:'#4ade80', variants:['Total','Parcial'],          note:'monocromática · caracterizada $560.000' },
     { id:'esq',     name:'Esquelético metálico',   price:390000, ico:'fas fa-cog',        col:'rgba(148,163,184,0.1)',icol:'#94a3b8', variants:['Sup.','Inf.'],              note:'por prótesis' },
   ]
 };

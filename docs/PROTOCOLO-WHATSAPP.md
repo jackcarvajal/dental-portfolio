@@ -107,7 +107,7 @@ Decir siempre **"precio de referencia, la cotización exacta depende del caso"**
 | Inlay / Onlay | $160.000 |
 | Puente 3 piezas | $480.000 |
 | Abutment / pilar | $280.000 |
-| Provisional PMMA | $90.000 |
+| Provisional PMMA | $60.000 |
 | Prótesis total CAD | $350.000 |
 | Barra sobre implantes | Cotización según caso |
 
