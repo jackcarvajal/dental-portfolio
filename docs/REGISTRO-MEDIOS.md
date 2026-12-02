@@ -24,6 +24,9 @@ nuevo, anótalo aquí: origen, permiso y crédito. Si no se sabe el origen, no s
 | `assets/alineadores/alineador-pulido-*` | Helia Ghaharian, Pexels | Pexels | /alineadores-cad |
 | `assets/alineadores/alineador-colocacion-*` | Arvind Philomin, Pexels | Pexels | /alineadores (Alejandro) |
 | `assets/alineadores/alineador-transparente-*` | Roberto Junior, Pexels | Pexels | Sin uso por ahora |
+| Escáner intraoral Dentsply Sirona Primescan («Dentsply Sirona Primescan intraoral scanner 02.jpg», Wikimedia Commons) | Викидим | CC BY 4.0: uso comercial libre **con crédito obligatorio** (autor + licencia en el pie) | Lista de precios PRODIGY 2026 (presentación), lámina «Escaneo digital». Es un escáner de otra marca: siempre rotulado «referencia» |
+| Odontólogo revisando la boca en pantalla (pexels.com/photo/6812508) | Pavel Danilyuk, Pexels | Pexels | Lista de precios PRODIGY 2026, «Escaneo digital» |
+| Planificación con tomografía en tableta (unsplash.com/photos/VckdJzo7ig0) | Quang Tri Nguyen, Unsplash | Unsplash: uso comercial libre | Lista de precios PRODIGY 2026, «Escaneo digital» |
 | Portadas de respaldo del blog por categoría (ia, materiales, equipo) | Unsplash, enlazadas (no descargadas) | Unsplash: uso comercial libre | `article.html` (ambas). Si el autor borra la foto, la portada desaparece. Pasó con «tecnologia» en Alejandro (404): el 25-nov se cambió por una foto propia. |
 
 ## Por confirmar ⚠
