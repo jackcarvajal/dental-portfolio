@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -2227,7 +2227,7 @@ const lineWompi = document.getElementById('line-wompi');
             if (STATE.categoriaKey === 'cad_quirurgica') {
                 const _subInfo2 = MATERIAL_DATA_MUT['cad_quirurgica']?.subtipos?.[STATE.subtipoId] || {};
                 if (_subInfo2.combo) {
-                    msg += `\n🖨️ *COMBO: DISEÑO + GUÍA IMPRESA*\nIncluye planificación digital + impresión resina Clase IIa. Anillas Neodent por defecto — otras casas: el cliente envía las anillas o PRODIGY gestiona sujeto a disponibilidad (sin garantía de tiempos). Pines no incluidos.\n`;
+                    msg += `\n🖨️ *COMBO: DISEÑO + GUÍA IMPRESA*\nIncluye planificación digital + impresión resina Clase IIa. Anillas aparte: el cliente las envía o las pide a la casa del implante. PRODIGY gestiona sujeto a disponibilidad (sin garantía de tiempos). Pines no incluidos.\n`;
                 } else {
                     msg += `\n⚠ *SOLO DISEÑO — Entrega STL*\nEl ajuste y resultado depende del proceso de manufactura del laboratorio del cliente. PRODIGY no garantiza resultados en equipos externos.\n💍 *Anillas:* Suministradas por el cliente o gestionadas por PRODIGY sujeto a disponibilidad — costo a cargo del cliente, sin garantía de tiempos.\n`;
                 }
