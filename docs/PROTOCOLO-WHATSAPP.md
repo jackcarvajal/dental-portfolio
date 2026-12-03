@@ -143,9 +143,9 @@ La misma del flujo de diseño y de la calculadora (salen del catálogo). Solo di
 | NTI / splint oclusal | $60.000 |
 | Férula de blanqueamiento (por arcada) | $25.000 |
 | Retenedor Hawley o Essix | $38.000 |
-| Dentadura completa (por arcada) | $200.000 |
+| Dentadura completa (por arcada) | $300.000 |
 | Parcial flexible o esqueleto | $120.000 |
-| Monobloque, prueba de dentadura (por arcada) | $100.000 |
+| Monobloque, prueba de dentadura (por arcada) | $150.000 |
 | Base de sobredentadura | $130.000 |
 | Escaneo de modelo en el laboratorio | $15.000 · con implantes $20.000 |
 | Alineadores · planificación, caso completo (ambas arcadas) | **$250.000**: $50.000 de viabilidad primero (si no sigue, es lo único) + $200.000 al aprobar |

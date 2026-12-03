@@ -15,8 +15,8 @@
 --   · NTI / splint oclusal ............................. $60.000   US$24
 --   · Férula de blanqueamiento, por arcada ............. $25.000   US$10   (nuevo)
 --   · Retenedor Hawley o Essix ......................... $38.000   US$15
---   · Dentadura completa, por arcada ................... $200.000  US$80   (nuevo; entre el volante y Ingelab)
---   · Monobloque (prueba de dentadura), por arcada ..... $100.000  US$40   (nuevo; la mitad de la dentadura)
+--   · Dentadura completa, por arcada ................... $300.000  US$80   (nuevo; lo que cobra Ingelab, consejo de Nicolás)
+--   · Monobloque (prueba de dentadura), por arcada ..... $150.000  US$40   (nuevo; la mitad de la dentadura)
 --   · Parcial flexible ................................. $120.000  US$48   (nuevo)
 --   · Esqueleto / PPR .................................. $120.000  US$48
 --   · Base de sobredentadura ........................... $130.000  US$52
@@ -38,8 +38,8 @@ VALUES
   ('splint_nti',            'cad_removible', 'diseno', 'NTI / Splint Oclusal',                            60000, 24, true),
   ('ferula_blanqueamiento', 'cad_removible', 'diseno', 'Férula de Blanqueamiento (por arcada)',           25000, 10, true),
   ('retenedor',             'cad_removible', 'diseno', 'Retenedor Hawley o Essix',                        38000, 15, true),
-  ('dentadura_total',       'cad_removible', 'diseno', 'Dentadura Completa (por arcada)',                200000, 80, true),
-  ('monobloque',            'cad_removible', 'diseno', 'Monobloque — prueba de dentadura (por arcada)',  100000, 40, true),
+  ('dentadura_total',       'cad_removible', 'diseno', 'Dentadura Completa (por arcada)',                300000, 80, true),
+  ('monobloque',            'cad_removible', 'diseno', 'Monobloque — prueba de dentadura (por arcada)',  150000, 40, true),
   ('parcial_flexible',      'cad_removible', 'diseno', 'Parcial Flexible',                               120000, 48, true),
   ('esqueleto',             'cad_removible', 'diseno', 'Esqueleto / PPR',                                120000, 48, true),
   ('sobredentadura',        'cad_removible', 'diseno', 'Base de Sobredentadura',                         130000, 52, true)
