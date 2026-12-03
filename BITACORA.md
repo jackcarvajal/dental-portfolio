@@ -9,6 +9,11 @@
 
 ---
 
+## 2026-12-03 (a) — Revisión de las listas de precios de diseño · calculadora de PRODIGY en US$12
+- ✅ Lista de diseño en pesos de Alejandro (artefacto QCEYDF…) = calculadoras de las dos webs = catálogo del 24-nov (pieza $30.000, sobre implante $50.000, pilar $25.000, guía 1 implante $180.000, barra $250.000, alineadores $250.000, express +$20.000). El «$90.000» del cotizador es el puente de 3 piezas.
+- ✅ calculadora-diseno.html (PRODIGY): el «desde / corona» y los valores iniciales decían **$14 USD**; el precio real es US$12 (igual que Alejandro y que PRECIOS_USD). SW prodigy-v81.
+- 💡 Los artefactos de las listas son privados (solo el dueño): para mandarlos a un cliente hay que compartirlos con enlace o descargar el PDF.
+
 ## 2026-12-02 (h) — Implantes a precio de mercado · /wa/visita para las visitas a clínicas
 
 - ✅ Lista de precios PRODIGY (presentación, versión 25, lámina «Otros servicios»): personalización de pilar 22→40 mil · opacado 15→30 mil · núcleo metal base 50→60 mil, según disponibilidad (tercerizado) · cerámica rosada 75→90 mil por unidad. Pilar de zirconio se queda en 150 mil. 💡 Colado de UCLA: no se ofrece. Esos 4 ítems solo están en la presentación (no en flujo-lab ni en la BD).
