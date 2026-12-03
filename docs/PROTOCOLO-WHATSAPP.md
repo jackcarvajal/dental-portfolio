@@ -130,13 +130,13 @@ La misma del flujo de diseño y de la calculadora (salen del catálogo). Solo di
 | Trabajo | Precio |
 |---|---|
 | Pieza cementada (corona, cofia, carilla, incrustación, póntico, endocrown) | $30.000 |
-| Pieza sobre implante (corona atornillada o sobre pilar personalizado) | $50.000 |
-| Pilar personalizado solo | $25.000 |
+| Pieza sobre implante (corona atornillada o sobre pilar personalizado) | $60.000 |
+| Pilar personalizado solo | $45.000 |
 | Provisional | $20.000 |
 | Encerado / mockup (por diente) | $15.000 |
-| Full Arch / híbrida (por unidad) | $30.000 (+ barra $250.000 por arcada si lleva barra) |
-| Encía | $10.000 por diente |
-| Barra | $250.000 |
+| Full Arch / híbrida (por unidad) | $35.000 (+ barra $300.000 por arcada si lleva barra) |
+| Encía | $15.000 por diente |
+| Barra | $300.000 |
 | Modelo para imprimir (por arcada) | $20.000 · con implantes $30.000 · troquel $7.500 c/u |
 | Sonrisa 3D | $150.000 |
 | Férula de descarga, reposicionamiento, plano de mordida, guía de desgaste o protector deportivo | $90.000 |
@@ -144,7 +144,8 @@ La misma del flujo de diseño y de la calculadora (salen del catálogo). Solo di
 | Férula de blanqueamiento (por arcada) | $25.000 |
 | Retenedor Hawley o Essix | $38.000 |
 | Dentadura completa (por arcada) | $300.000 |
-| Parcial flexible o esqueleto | $120.000 |
+| Parcial flexible o acrílica, 1 a 4 dientes · esqueleto | $150.000 |
+| Parcial de 5 dientes o más (como dentadura completa) | $300.000 |
 | Monobloque, prueba de dentadura (por arcada) | $150.000 |
 | Base de sobredentadura | $130.000 |
 | Escaneo de modelo en el laboratorio | $15.000 · con implantes $20.000 |

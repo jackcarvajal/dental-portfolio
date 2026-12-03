@@ -9,6 +9,11 @@
 
 ---
 
+## 2026-12-03 (c) — Diseño de implantes más alto y parcial según dientes
+- ✅ Alejandro: «estos costos están un poco bajos» (diseño de implantes) y «la parcial depende de unidades». Pesos: full arch/híbrida $35.000 por diente · encía $15.000 por diente (US$5) · barra $300.000 · corona atornillada $60.000 · pilar personalizado $45.000 · parcial flexible o acrílica de 1 a 4 dientes $150.000 (US$40) · parcial de 5 dientes o más $300.000 (como dentadura, US$80) · esqueleto $150.000 (US$60). Los dólares de implantes no cambian.
+- ✅ Respaldo de calculadora y flujo de diseño actualizado. docs/PROTOCOLO-WHATSAPP.md al día. SW prodigy-v83.
+- 🟡 Todo entra en sql/catalogo-removibles-ferulas-2026.sql (19 filas; repo PRODIGY), que aún no se corre.
+
 ## 2026-12-03 (b) — Férulas y removibles a precio de mercado (igual en Alejandro)
 - ✅ Decisión de Alejandro tras compararlo con Sindekar, Ares, Rubén Galvis y un volante de diseñador (férula $90–100 mil; total y parcial $120 mil): férulas de descarga, reposicionamiento, plano de mordida, guía de desgaste y protector deportivo $90.000 / US$36 · NTI $60.000 / US$24 · blanqueamiento $25.000 / US$10 por arcada · retenedor $38.000 / US$15 · parcial flexible y esqueleto $120.000 / US$48 · base de sobredentadura $130.000 / US$52 · dentadura completa $300.000 / US$80 y monobloque $150.000 / US$40 por arcada (ajuste del mismo día, consejo de Nicolás: Nicolás Sandoval, de Ingelab, cobra US$75 ≈ $300.000 por arcada solo diseño; Ingelab vende la total impresa en $800.000).
 - ✅ calculadora-diseno (precios, etiquetas y respaldo; ahora leen del catálogo) · flujo-diseno (respaldo de férula, reposicionamiento, esqueleto y sobredentadura) · docs/PROTOCOLO-WHATSAPP.md · listas de precios (artefactos). SW prodigy-v82.

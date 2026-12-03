@@ -489,9 +489,9 @@ const CAT_DEF = {
   waxup:['waxup',1,1], implante_corona:['corona_ator',1,1]
 };
 // Respaldo [pesos, dólares] por id del catálogo (si no carga); se actualiza del catálogo al abrir
-const CAT = { corona:[30000,12], carilla:[30000,12], puente:[30000,12], pilar_pers:[25000,18], guia_1:[180000,60], all_on_4:[30000,12],
+const CAT = { corona:[30000,12], carilla:[30000,12], puente:[30000,12], pilar_pers:[45000,18], guia_1:[180000,60], all_on_4:[35000,12],
   setup_orto:[250000,90], provisional:[20000,0], sonrisa_3d:[150000,80], diseno_modelo:[20000,4], endocrown:[30000,0], inlay:[30000,12],
-  encerado:[15000,50], guia_4:[360000,0], guia_reborde:[216000,0], barra:[250000,150], ferula:[90000,36], ferula_repo:[90000,36], plano_mordida:[90000,36], guia_desgaste:[90000,36], splint_nti:[60000,24], retenedor:[38000,15], parcial_flexible:[120000,48], waxup:[15000,0], corona_ator:[50000,18] };
+  encerado:[15000,50], guia_4:[360000,0], guia_reborde:[216000,0], barra:[300000,150], ferula:[90000,36], ferula_repo:[90000,36], plano_mordida:[90000,36], guia_desgaste:[90000,36], splint_nti:[60000,24], retenedor:[38000,15], parcial_flexible:[150000,40], waxup:[15000,0], corona_ator:[60000,18] };
 let EXPRESS_COP = 20000;
 function copUnit(k) { const d = CAT_DEF[k], c = d && CAT[d[0]]; if (c && c[0] > 0) return c[0] * d[1]; const b = PRECIOS_USD[k] ? PRECIOS_USD[k].base : 0; return b ? Math.round(b * 2500 / 1000) * 1000 : 0; }
 function porUnidad(k) { const d = CAT_DEF[k]; return cur === 'COP' && d ? !!d[2] : !PRECIOS_USD[k].fixedQty; }
