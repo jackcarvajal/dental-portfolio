@@ -10,7 +10,7 @@
 ---
 
 ## 2026-12-03 (b) — Férulas y removibles a precio de mercado (igual en Alejandro)
-- ✅ Decisión de Alejandro tras compararlo con Sindekar, Ares, Rubén Galvis y un volante de diseñador (férula $90–100 mil; total y parcial $120 mil): férulas de descarga, reposicionamiento, plano de mordida, guía de desgaste y protector deportivo $90.000 / US$36 · NTI $60.000 / US$24 · blanqueamiento $25.000 / US$10 por arcada · retenedor $38.000 / US$15 · dentadura completa, parcial flexible y esqueleto $120.000 / US$48 · monobloque $60.000 / US$24 · base de sobredentadura $130.000 / US$52.
+- ✅ Decisión de Alejandro tras compararlo con Sindekar, Ares, Rubén Galvis y un volante de diseñador (férula $90–100 mil; total y parcial $120 mil): férulas de descarga, reposicionamiento, plano de mordida, guía de desgaste y protector deportivo $90.000 / US$36 · NTI $60.000 / US$24 · blanqueamiento $25.000 / US$10 por arcada · retenedor $38.000 / US$15 · parcial flexible y esqueleto $120.000 / US$48 · base de sobredentadura $130.000 / US$52 · dentadura completa $200.000 / US$80 y monobloque $100.000 / US$40 por arcada (ajuste del mismo día: Nicolás Sandoval, de Ingelab, cobra US$75 ≈ $300.000 por arcada solo diseño; Ingelab vende la total impresa en $800.000).
 - ✅ calculadora-diseno (precios, etiquetas y respaldo; ahora leen del catálogo) · flujo-diseno (respaldo de férula, reposicionamiento, esqueleto y sobredentadura) · docs/PROTOCOLO-WHATSAPP.md · listas de precios (artefactos). SW prodigy-v82.
 - 🟡 sql/catalogo-removibles-ferulas-2026.sql (13 filas, 9 nuevas; ids verificados libres en la base real) — lo corre Alejandro; hasta entonces la web lee los precios viejos.
 
