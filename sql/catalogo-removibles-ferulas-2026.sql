@@ -24,8 +24,8 @@
 --   · Full arch / híbrida, por diente .................. $35.000   US$12   (antes $30.000)
 --   · Encía, por diente ................................ $15.000   US$5    (antes $10.000 / US$3)
 --   · Barra de implantes ............................... $300.000  US$150  (antes $250.000; Sindekar $275.000)
---   · Corona atornillada ............................... $60.000   US$18   (antes $50.000; Sindekar $48.600)
---   · Pilar personalizado .............................. $45.000   US$18   (antes $25.000, más barato que una corona)
+--   · Corona atornillada ............................... $70.000   US$18   (antes $50.000; decisión de Alejandro)
+--   · Pilar personalizado .............................. $70.000   US$18   (antes $25.000; decisión de Alejandro)
 --   · Base de sobredentadura ........................... $130.000  US$52
 -- Los ids nuevos no existen en ningún flujo (verificado el 3-dic contra la base real). Las filas nuevas
 -- no cambian los formularios (el flujo de diseño solo lee los ids que ya tiene); las usan el asistente,
@@ -54,8 +54,8 @@ VALUES
   ('all_on_4',              'cad_implantes', 'diseno', 'Full Arch / Híbrida (por unidad)',                35000, 12, true),
   ('encia_unidad',          'cad_implantes', 'diseno', 'Encía (por diente)',                              15000,  5, true),
   ('barra',                 'cad_implantes', 'diseno', 'Barra de Implantes (primaria)',                  300000, 150, true),
-  ('corona_ator',           'cad_implantes', 'diseno', 'Corona Atornillada',                              60000, 18, true),
-  ('pilar_pers',            'cad_implantes', 'diseno', 'Pilar Personalizado',                             45000, 18, true)
+  ('corona_ator',           'cad_implantes', 'diseno', 'Corona Atornillada',                              70000, 18, true),
+  ('pilar_pers',            'cad_implantes', 'diseno', 'Pilar Personalizado',                             70000, 18, true)
 ON CONFLICT (id) DO UPDATE
 SET categoria  = EXCLUDED.categoria,
     flujo      = EXCLUDED.flujo,

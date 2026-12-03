@@ -10,8 +10,8 @@
 ---
 
 ## 2026-12-03 (c) — Diseño de implantes más alto y parcial según dientes
-- ✅ Alejandro: «estos costos están un poco bajos» (diseño de implantes) y «la parcial depende de unidades». Pesos: full arch/híbrida $35.000 por diente · encía $15.000 por diente (US$5) · barra $300.000 · corona atornillada $60.000 · pilar personalizado $45.000 · parcial flexible o acrílica de 1 a 4 dientes $150.000 (US$40) · parcial de 5 dientes o más $300.000 (como dentadura, US$80) · esqueleto $150.000 (US$60). Los dólares de implantes no cambian.
-- ✅ Respaldo de calculadora y flujo de diseño actualizado. docs/PROTOCOLO-WHATSAPP.md al día. SW prodigy-v83.
+- ✅ Alejandro: «estos costos están un poco bajos» (diseño de implantes) y «la parcial depende de unidades». Pesos: full arch/híbrida $35.000 por diente · encía $15.000 por diente (US$5) · barra $300.000 · corona atornillada $70.000 · pilar personalizado $70.000 (ajuste de Alejandro el mismo día) · parcial flexible o acrílica de 1 a 4 dientes $150.000 (US$40) · parcial de 5 dientes o más $300.000 (como dentadura, US$80) · esqueleto $150.000 (US$60). Los dólares de implantes no cambian.
+- ✅ Respaldo de calculadora y flujo de diseño actualizado. docs/PROTOCOLO-WHATSAPP.md al día. SW prodigy-v84.
 - 🟡 Todo entra en sql/catalogo-removibles-ferulas-2026.sql (19 filas; repo PRODIGY), que aún no se corre.
 
 ## 2026-12-03 (b) — Férulas y removibles a precio de mercado (igual en Alejandro)

@@ -130,8 +130,8 @@ La misma del flujo de diseño y de la calculadora (salen del catálogo). Solo di
 | Trabajo | Precio |
 |---|---|
 | Pieza cementada (corona, cofia, carilla, incrustación, póntico, endocrown) | $30.000 |
-| Pieza sobre implante (corona atornillada o sobre pilar personalizado) | $60.000 |
-| Pilar personalizado solo | $45.000 |
+| Pieza sobre implante (corona atornillada o sobre pilar personalizado) | $70.000 |
+| Pilar personalizado solo | $70.000 |
 | Provisional | $20.000 |
 | Encerado / mockup (por diente) | $15.000 |
 | Full Arch / híbrida (por unidad) | $35.000 (+ barra $300.000 por arcada si lleva barra) |
