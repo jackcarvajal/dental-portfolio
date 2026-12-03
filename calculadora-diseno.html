@@ -336,19 +336,19 @@ html,body{overflow-x:clip;}
         <button type="button" class="srv-btn" data-key="ferula" onclick="selSrv(this)">
           <div class="ico">🛡️</div>
           <div class="lbl">Férula Michigan</div>
-          <div class="prc" id="p-ferula">$29 USD</div>
+          <div class="prc" id="p-ferula">$36 USD</div>
           <div class="time">⏱ 24h</div>
         </button>
         <button type="button" class="srv-btn" data-key="guia_desgaste" onclick="selSrv(this)">
           <div class="ico">⚖️</div>
           <div class="lbl">Guía de Desgaste</div>
-          <div class="prc" id="p-guia_desgaste">$21 USD</div>
+          <div class="prc" id="p-guia_desgaste">$36 USD</div>
           <div class="time">⏱ 24h</div>
         </button>
         <button type="button" class="srv-btn" data-key="plano_mordida" onclick="selSrv(this)">
           <div class="ico">📏</div>
           <div class="lbl">Plano de Mordida</div>
-          <div class="prc" id="p-plano_mordida">$21 USD</div>
+          <div class="prc" id="p-plano_mordida">$36 USD</div>
           <div class="time">⏱ 24h</div>
         </button>
       </div>
@@ -469,9 +469,9 @@ const PRECIOS_USD = {
   barra_implante: { base:125, lbl:'Barra sobre Implantes',       fixedQty:true,  time:'48–72h' },
   supra:       { base:45,  lbl:'Supraestructura Atornillada', fixedQty:false, time:'24h' },
   retenedor:   { base:15,  lbl:'Retenedor Hawley/Essix',    fixedQty:false, time:'24h'    },
-  ferula:      { base:29,  lbl:'Férula Michigan',           fixedQty:true,  time:'24h'    },
-  guia_desgaste: { base:21, lbl:'Guía de Desgaste',         fixedQty:false, time:'24h'    },
-  plano_mordida: { base:21, lbl:'Plano de Mordida',         fixedQty:false, time:'24h'    },
+  ferula:      { base:36,  lbl:'Férula Michigan',           fixedQty:true,  time:'24h'    },
+  guia_desgaste: { base:36, lbl:'Guía de Desgaste',         fixedQty:false, time:'24h'    },
+  plano_mordida: { base:36, lbl:'Plano de Mordida',         fixedQty:false, time:'24h'    },
 };
 const EXTRAS_USD = { urgente:10 };   // la revisión adicional (20 %) no se cotiza: solo se cobra si la piden tras la 2.ª (22-nov-2026)
 let cur = 'USD';
@@ -485,13 +485,13 @@ const CAT_DEF = {
   corona:['corona',1,1], maryland:['puente',1,1], carilla:['carilla',1,1], puente:['puente',3,0], abutment:['pilar_pers',1,1], guia:['guia_1',1,1],
   fullarch:['all_on_4',1,1], alineadores:['setup_orto',1,0], provisional:['provisional',1,1], dsd:['sonrisa_3d',1,0],
   modelo:['diseno_modelo',1,1], endocrown:['endocrown',1,1], onlay:['inlay',1,1], mockup:['encerado',1,1],
-  guia_compleja:['guia_4',1,1], guia_reduccion:['guia_reborde',1,1], barra_implante:['barra',1,0], ferula:['ferula',1,0],
+  guia_compleja:['guia_4',1,1], guia_reduccion:['guia_reborde',1,1], barra_implante:['barra',1,0], ferula:['ferula',1,0], retenedor:['retenedor',1,1], guia_desgaste:['guia_desgaste',1,1], plano_mordida:['plano_mordida',1,1],
   waxup:['waxup',1,1], implante_corona:['corona_ator',1,1]
 };
 // Respaldo [pesos, dólares] por id del catálogo (si no carga); se actualiza del catálogo al abrir
 const CAT = { corona:[30000,12], carilla:[30000,12], puente:[30000,12], pilar_pers:[25000,18], guia_1:[180000,60], all_on_4:[30000,12],
   setup_orto:[250000,90], provisional:[20000,0], sonrisa_3d:[150000,80], diseno_modelo:[20000,4], endocrown:[30000,0], inlay:[30000,12],
-  encerado:[15000,50], guia_4:[360000,0], guia_reborde:[216000,0], barra:[250000,150], ferula:[35000,25], waxup:[15000,0], corona_ator:[50000,18] };
+  encerado:[15000,50], guia_4:[360000,0], guia_reborde:[216000,0], barra:[250000,150], ferula:[90000,36], ferula_repo:[90000,36], plano_mordida:[90000,36], guia_desgaste:[90000,36], splint_nti:[60000,24], retenedor:[38000,15], parcial_flexible:[120000,48], waxup:[15000,0], corona_ator:[50000,18] };
 let EXPRESS_COP = 20000;
 function copUnit(k) { const d = CAT_DEF[k], c = d && CAT[d[0]]; if (c && c[0] > 0) return c[0] * d[1]; const b = PRECIOS_USD[k] ? PRECIOS_USD[k].base : 0; return b ? Math.round(b * 2500 / 1000) * 1000 : 0; }
 function porUnidad(k) { const d = CAT_DEF[k]; return cur === 'COP' && d ? !!d[2] : !PRECIOS_USD[k].fixedQty; }

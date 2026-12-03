@@ -9,6 +9,11 @@
 
 ---
 
+## 2026-12-03 (b) — Férulas y removibles a precio de mercado (igual en Alejandro)
+- ✅ Decisión de Alejandro tras compararlo con Sindekar, Ares, Rubén Galvis y un volante de diseñador (férula $90–100 mil; total y parcial $120 mil): férulas de descarga, reposicionamiento, plano de mordida, guía de desgaste y protector deportivo $90.000 / US$36 · NTI $60.000 / US$24 · blanqueamiento $25.000 / US$10 por arcada · retenedor $38.000 / US$15 · dentadura completa, parcial flexible y esqueleto $120.000 / US$48 · monobloque $60.000 / US$24 · base de sobredentadura $130.000 / US$52.
+- ✅ calculadora-diseno (precios, etiquetas y respaldo; ahora leen del catálogo) · flujo-diseno (respaldo de férula, reposicionamiento, esqueleto y sobredentadura) · docs/PROTOCOLO-WHATSAPP.md · listas de precios (artefactos). SW prodigy-v82.
+- 🟡 sql/catalogo-removibles-ferulas-2026.sql (13 filas, 9 nuevas; ids verificados libres en la base real) — lo corre Alejandro; hasta entonces la web lee los precios viejos.
+
 ## 2026-12-03 (a) — Revisión de las listas de precios de diseño · calculadora de PRODIGY en US$12
 - ✅ Lista de diseño en pesos de Alejandro (artefacto QCEYDF…) = calculadoras de las dos webs = catálogo del 24-nov (pieza $30.000, sobre implante $50.000, pilar $25.000, guía 1 implante $180.000, barra $250.000, alineadores $250.000, express +$20.000). El «$90.000» del cotizador es el puente de 3 piezas.
 - ✅ calculadora-diseno.html (PRODIGY): el «desde / corona» y los valores iniciales decían **$14 USD**; el precio real es US$12 (igual que Alejandro y que PRECIOS_USD). SW prodigy-v81.

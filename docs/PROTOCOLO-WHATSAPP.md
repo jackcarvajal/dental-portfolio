@@ -139,7 +139,13 @@ La misma del flujo de diseño y de la calculadora (salen del catálogo). Solo di
 | Barra | $250.000 |
 | Modelo para imprimir (por arcada) | $20.000 · con implantes $30.000 · troquel $7.500 c/u |
 | Sonrisa 3D | $150.000 |
-| Férula | $35.000 |
+| Férula de descarga, reposicionamiento, plano de mordida, guía de desgaste o protector deportivo | $90.000 |
+| NTI / splint oclusal | $60.000 |
+| Férula de blanqueamiento (por arcada) | $25.000 |
+| Retenedor Hawley o Essix | $38.000 |
+| Dentadura completa (por arcada) · parcial flexible · esqueleto | $120.000 |
+| Monobloque, prueba de dentadura (por arcada) | $60.000 |
+| Base de sobredentadura | $130.000 |
 | Escaneo de modelo en el laboratorio | $15.000 · con implantes $20.000 |
 | Alineadores · planificación, caso completo (ambas arcadas) | **$250.000**: $50.000 de viabilidad primero (si no sigue, es lo único) + $200.000 al aprobar |
 | Alineadores impresos (fabricación, solo Colombia) | **$55.000** por alineador terminado (arcada y etapa) · plantilla de attachments $35.000 por arcada · retenedor Essix $55.000 por arcada |
