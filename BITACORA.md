@@ -13,6 +13,7 @@
 
 - ✅ Lista de precios PRODIGY (presentación, versión 25, lámina «Otros servicios»): personalización de pilar 22→40 mil · opacado 15→30 mil · núcleo metal base 50→60 mil, según disponibilidad (tercerizado) · cerámica rosada 75→90 mil por unidad. Pilar de zirconio se queda en 150 mil. 💡 Colado de UCLA: no se ofrece. Esos 4 ítems solo están en la presentación (no en flujo-lab ni en la BD).
 - 🟡 functions/wa/[[fuente]].js: frase «me visitó su asesora» para /wa/visita y /wa/visita-<n> (una tarjeta por clínica; alias /wa/asesora, /wa/visitadora). Probado local.
+- ✅ (3-dic) Lista de precios PRODIGY v27: lámina nueva «Paquetes por caso» (14) — implante completo (guía impresa + corona Ti-Base) $650.000 y $380.000 por implante adicional; carillas inyectadas con cutback 6/8/10 = $1,38 M / $1,8 M / $2,2 M, más de 10 a $220.000 c/u, 1 prueba en resina incluida y la segunda a $10.000 por unidad; zirconio prepagado 10 HT $2 M / 10 multicapa $2,6 M (12 meses). En el índice. Solo en la lista.
 - 💡 Las visitas a clínicas y el escáner a domicilio los hace la misma persona del equipo. La hoja de prospección (Claude Sheets, privada) ganó la columna «Zona» y el estado «Visitada».
 
 ## 2026-12-02 (g) — Precio de apertura para clínicas nuevas · /wa/apertura · fotos JPG alteradas en el disco
