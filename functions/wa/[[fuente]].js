@@ -31,6 +31,7 @@ const FRASES = {
     web: 'vi su página web', tarjeta: 'vi su tarjeta', volante: 'vi su volante', qr: 'escaneé su código QR',
     correo: 'recibí su correo', referido: 'me recomendaron con ustedes', evento: 'los conocí en un evento',
     nfc: 'toqué el mini escáner que me dejaron', apertura: 'vi su precio de apertura',
+    visita: 'me visitó su asesora',
   },
   en: {
     google: 'I found you on Google', instagram: 'I saw you on Instagram', facebook: 'I saw you on Facebook',
@@ -38,6 +39,7 @@ const FRASES = {
     web: 'I saw your website', tarjeta: 'I saw your card', volante: 'I saw your flyer', qr: 'I scanned your QR code',
     correo: 'I got your email', referido: 'I was referred to you', evento: 'we met at an event',
     nfc: 'I tapped the mini scanner you left me', apertura: 'I saw your opening price',
+    visita: 'your advisor visited me',
   },
 };
 
@@ -45,6 +47,7 @@ const ALIAS = {
   maps: 'google', gbp: 'google', 'google-maps': 'google', ig: 'instagram', fb: 'facebook', yt: 'youtube',
   card: 'tarjeta', flyer: 'volante', email: 'correo', mail: 'correo', recomendado: 'referido',
   referral: 'referido', feria: 'evento', congreso: 'evento', event: 'evento', sitio: 'web', website: 'web',
+  asesora: 'visita', visitadora: 'visita',
 };
 
 const BOT = /bot\b|bot\/|crawl|spider|slurp|preview|facebookexternalhit|facebookcatalog|whatsapp\/|telegram|discord|skype|embedly|quora|pinterest\/|vkshare|headless|lighthouse|curl\/|wget|python|node-fetch|undici|axios|go-http|java\/|okhttp|monitor|uptime/i;
@@ -124,7 +127,9 @@ export async function onRequest(context) {
     // piden agendar un escaneo; la frase sale del canal del sufijo. La fuente completa se anota igual (nfc-03 ≠ nfc-04).
     const tema = /^(escaneo|nfc)(-|$)/.test(fuente) ? 'escaneo' : '';
     const sufijo = fuente.split('-').slice(1).join('-');
-    const frase = FRASES[lang][fuente] || (tema && (FRASES[lang][ALIAS[sufijo] || sufijo] || (fuente.startsWith('nfc') ? FRASES[lang].nfc : '')));
+    // Visitas a clínicas: /wa/visita o /wa/visita-<n> (una tarjeta por clínica visitada).
+    const frase = FRASES[lang][fuente] || (tema && (FRASES[lang][ALIAS[sufijo] || sufijo] || (fuente.startsWith('nfc') ? FRASES[lang].nfc : '')))
+      || (fuente.startsWith('visita-') ? FRASES[lang].visita : '');
     const resto = tema ? t.escaneo : t.resto;
     const texto = frase ? `${t.saludo} ${frase} ${t.y} ${resto}` : `${t.saludo} ${resto}`;
     destino = `https://wa.me/${NUMERO}?text=${encodeURIComponent(texto)}`;

@@ -9,6 +9,12 @@
 
 ---
 
+## 2026-12-02 (h) — Implantes a precio de mercado · /wa/visita para las visitas a clínicas
+
+- ✅ Lista de precios PRODIGY (presentación, versión 25, lámina «Otros servicios»): personalización de pilar 22→40 mil · opacado 15→30 mil · núcleo metal base 50→60 mil, según disponibilidad (tercerizado) · cerámica rosada 75→90 mil por unidad. Pilar de zirconio se queda en 150 mil. 💡 Colado de UCLA: no se ofrece. Esos 4 ítems solo están en la presentación (no en flujo-lab ni en la BD).
+- 🟡 functions/wa/[[fuente]].js: frase «me visitó su asesora» para /wa/visita y /wa/visita-<n> (una tarjeta por clínica; alias /wa/asesora, /wa/visitadora). Probado local.
+- 💡 Las visitas a clínicas y el escáner a domicilio los hace la misma persona del equipo. La hoja de prospección (Claude Sheets, privada) ganó la columna «Zona» y el estado «Visitada».
+
 ## 2026-12-02 (g) — Precio de apertura para clínicas nuevas · /wa/apertura · fotos JPG alteradas en el disco
 
 - 💡 Informe «Precios de laboratorio por ciudad» (Claude Docs, privado): Barranquilla (Kevin Díaz, Fábrica de Sonrisas) es el piso del mercado. Precio de apertura propuesto para clínicas nuevas (hasta 31-mar-2027 o 3 casos): zirconio 190/230/260 mil, disilicato inyectado 200 y fresado 250 mil, carilla estratificada 230 mil, corona Ti-Base 290 mil. NO está en flujo-lab ni en la lista: va por WhatsApp (pieza y mensajes en `Descargas\apertura-prodigy\`).
