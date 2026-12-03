@@ -202,7 +202,8 @@ for (const f of htmlFiles) {
   // 50/50: Laboratorio Full (flujo-lab) y el escaneo a domicilio (50 % al agendar, 50 % al terminar la visita; decisión del 1-dic-2026)
   if (!['flujo-lab.html', 'escaner-domicilio.html'].includes(rel(f))) for (const m of t.matchAll(PAGO50)) { polIssues++; console.log('   \x1b[31m✗ ' + rel(f) + ':\x1b[0m el 50/50 es solo de Laboratorio Full: «' + m[0] + '»'); }
   for (const m of t.matchAll(INCL)) { polIssues++; console.log('   \x1b[31m✗ ' + rel(f) + ':\x1b[0m lo incluido en el precio se dice «incluido»: «' + m[0] + '»'); }
-  for (const m of t.matchAll(REV_N)) { polIssues++; console.log('   \x1b[31m✗ ' + rel(f) + ':\x1b[0m contradice las 2 revisiones incluidas: «' + m[0] + '»'); }
+  // Alineadores: la planificación incluye 1 revisión (decisión de Alejandro, 3-dic-2026) → excepción a las 2 revisiones
+  if (!/alinead|aligner/i.test(rel(f))) for (const m of t.matchAll(REV_N)) { polIssues++; console.log('   \x1b[31m✗ ' + rel(f) + ':\x1b[0m contradice las 2 revisiones incluidas: «' + m[0] + '»'); }
   for (const m of t.replace(/<\/?(strong|b|em|i|a|span|small)\b[^>]*>/gi, '').replace(/<[^>]+>/g, '. ').matchAll(REV_PCT)) if (m[2] !== '20') {
     polIssues++; console.log('   \x1b[31m✗ ' + rel(f) + ':\x1b[0m revisión adicional al ' + m[2] + ' % (la política es 20 %): «' + m[0].slice(-90).replace(/\s+/g, ' ') + '»');
   }
