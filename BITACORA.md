@@ -9,6 +9,10 @@
 
 ---
 
+## 2026-12-03 (d) — Alineadores: 1 revisión incluida
+- ✅ Decisión de Alejandro: en alineadores la planificación incluye **1 revisión**; los cambios adicionales tienen costo. alineadores-cad, envia-alineadores, en/dental-aligners y app/facturacion-alineadores (texto y aviso «ya usaste la revisión incluida» desde la 1.ª). SW prodigy-v85.
+- 🟡 El límite gratis de las RPC de revisión (prodigy_rd_*) sigue contando 2; cobrar desde la 2.ª exige cambio en la base.
+
 ## 2026-12-03 (c) — Diseño de implantes más alto y parcial según dientes
 - ✅ Alejandro: «estos costos están un poco bajos» (diseño de implantes) y «la parcial depende de unidades». Pesos: full arch/híbrida $35.000 por diente · encía $15.000 por diente (US$5) · barra $300.000 · corona atornillada $70.000 · pilar personalizado $70.000 (ajuste de Alejandro el mismo día) · parcial flexible o acrílica de 1 a 4 dientes $150.000 (US$40) · parcial de 5 dientes o más $300.000 (como dentadura, US$80) · esqueleto $150.000 (US$60). Los dólares de implantes no cambian.
 - ✅ Respaldo de calculadora y flujo de diseño actualizado. docs/PROTOCOLO-WHATSAPP.md al día. SW prodigy-v84.
