@@ -12,12 +12,12 @@
 ## 2026-12-03 (c) — Diseño de implantes más alto y parcial según dientes
 - ✅ Alejandro: «estos costos están un poco bajos» (diseño de implantes) y «la parcial depende de unidades». Pesos: full arch/híbrida $35.000 por diente · encía $15.000 por diente (US$5) · barra $300.000 · corona atornillada $70.000 · pilar personalizado $70.000 (ajuste de Alejandro el mismo día) · parcial flexible o acrílica de 1 a 4 dientes $150.000 (US$40) · parcial de 5 dientes o más $300.000 (como dentadura, US$80) · esqueleto $150.000 (US$60). Los dólares de implantes no cambian.
 - ✅ Respaldo de calculadora y flujo de diseño actualizado. docs/PROTOCOLO-WHATSAPP.md al día. SW prodigy-v84.
-- 🟡 Todo entra en sql/catalogo-removibles-ferulas-2026.sql (19 filas; repo PRODIGY), que aún no se corre.
+- ✅ SQL corrido por Alejandro el 3-dic (19 filas verificadas en la base) y calculadoras de las dos webs mostrando los precios nuevos en pesos (férula $90.000, corona atornillada y pilar $70.000, full arch $35.000, barra $300.000, parcial $150.000, NTI $60.000).
 
 ## 2026-12-03 (b) — Férulas y removibles a precio de mercado (igual en Alejandro)
 - ✅ Decisión de Alejandro tras compararlo con Sindekar, Ares, Rubén Galvis y un volante de diseñador (férula $90–100 mil; total y parcial $120 mil): férulas de descarga, reposicionamiento, plano de mordida, guía de desgaste y protector deportivo $90.000 / US$36 · NTI $60.000 / US$24 · blanqueamiento $25.000 / US$10 por arcada · retenedor $38.000 / US$15 · parcial flexible y esqueleto $120.000 / US$48 · base de sobredentadura $130.000 / US$52 · dentadura completa $300.000 / US$80 y monobloque $150.000 / US$40 por arcada (ajuste del mismo día, consejo de Nicolás: Nicolás Sandoval, de Ingelab, cobra US$75 ≈ $300.000 por arcada solo diseño; Ingelab vende la total impresa en $800.000).
 - ✅ calculadora-diseno (precios, etiquetas y respaldo; ahora leen del catálogo) · flujo-diseno (respaldo de férula, reposicionamiento, esqueleto y sobredentadura) · docs/PROTOCOLO-WHATSAPP.md · listas de precios (artefactos). SW prodigy-v82.
-- 🟡 sql/catalogo-removibles-ferulas-2026.sql (13 filas, 9 nuevas; ids verificados libres en la base real) — lo corre Alejandro; hasta entonces la web lee los precios viejos.
+- ✅ sql/catalogo-removibles-ferulas-2026.sql corrido (ver 3-dic (c)).
 
 ## 2026-12-03 (a) — Revisión de las listas de precios de diseño · calculadora de PRODIGY en US$12
 - ✅ Lista de diseño en pesos de Alejandro (artefacto QCEYDF…) = calculadoras de las dos webs = catálogo del 24-nov (pieza $30.000, sobre implante $50.000, pilar $25.000, guía 1 implante $180.000, barra $250.000, alineadores $250.000, express +$20.000). El «$90.000» del cotizador es el puente de 3 piezas.
