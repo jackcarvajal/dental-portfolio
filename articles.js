@@ -2,10 +2,198 @@
    PRODIGY — Base de artículos técnicos
    Para agregar un artículo manualmente: copia un objeto del array
    y llena los campos. article.html lo renderiza automáticamente.
-   Última actualización automática: 2026-12-02
+   Última actualización automática: 2026-12-04
    ============================================================ */
 
 var ARTICLES = [
+
+/* ─────────────────────────────────────────────────── */
+{
+  "id": "diseno-cad-remoto-2026-12-04-2f45",
+  "titulo": "Protocolos clínicos en flujos CAD remotos y precisión de escáneres",
+  "titulo_seo": "Flujo CAD dental remoto y precisión de escáneres intraorales",
+  "subtitulo": "Análisis de la evidencia sobre escáneres intraorales, cuerpos de escaneo y flujos digitales en prostodoncia.",
+  "categoria": "flujos",
+  "chip": "Flujo Remoto",
+  "fecha": "2026-12-04",
+  "lectura": "7 min",
+  "vistas": "0",
+  "emoji": "📡",
+  "grad": "grad-1",
+  "og_img": "https://upload.wikimedia.org/wikipedia/commons/1/14/Disc_with_dental_implants_made_with_WorkNC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "img_credit": "Wikipedia — CAD/CAM dentistry",
+  "img_link": "https://en.wikipedia.org/wiki/CAD%2FCAM%20dentistry",
+  "autor": "Alejandro Carvajal",
+  "instagram": "jackcarvajal",
+  "contenido": [
+    {
+      "t": "p",
+      "c": "La odontología restauradora y protésica actual ha experimentado una transformación radical impulsada por la adopción de tecnologías digitales. El flujo de trabajo clínico que integra escáneres intraorales y diseño asistido por computadora (CAD) permite la fabricación de restauraciones precisas sobre dientes naturales e implantes (Rutkūnas et al., 2024)."
+    },
+    {
+      "t": "img",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Disc_with_dental_implants_made_with_WorkNC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "alt": "Flujo de trabajo CAD dental remoto — protocolos y evidencia",
+      "caption": "Wikipedia — CAD/CAM dentistry · Wikimedia Commons (CC BY-SA)"
+    },
+    {
+      "t": "h2",
+      "c": "Evolución y diseño en los cuerpos de escaneo intraoral"
+    },
+    {
+      "t": "p",
+      "c": "El diseño de los cuerpos de escaneo intraoral (ISB) presenta una alta variabilidad que impacta directamente en la precisión del escaneo digital y en el proceso de ingeniería inversa necesario para el diseño CAD (Mizumoto et al., 2018). Las características geométricas de estos componentes son fundamentales para asegurar la correcta transferencia de posición tridimensional de los implantes hacia el software de diseño."
+    },
+    {
+      "t": "list",
+      "items": [
+        "Variabilidad en el diseño de los cuerpos de escaneo intraoral (Mizumoto et al., 2018)",
+        "Importancia de la geometría del cuerpo de escaneo en la precisión digital (Mizumoto et al., 2018)",
+        "Evolución del rol de los ISB en los procesos CAD-CAM (Mizumoto et al., 2018)",
+        "Evaluación de cuerpos de escaneo disponibles comercialmente (Mizumoto et al., 2018)",
+        "Relación entre la tecnología de escaneo intraoral y la digitalización (Mizumoto et al., 2018)"
+      ]
+    },
+    {
+      "t": "h2",
+      "c": "Precisión en impresiones digitales y convencionales para prótesis sobre implantes"
+    },
+    {
+      "t": "p",
+      "c": "La precisión tridimensional de las impresiones digitales mediante escáneres intraorales y fotogrametría ha sido objeto de múltiples investigaciones recientes para determinar su viabilidad frente a las técnicas convencionales en arcadas completas y restauraciones unitarias (Alfaraj et al., 2026)."
+    },
+    {
+      "t": "table",
+      "headers": [
+        "Estudio / Autor",
+        "Enfoque Metodológico",
+        "Variables Evaluadas"
+      ],
+      "rows": [
+        [
+          "Alfaraj et al., 2026",
+          "Revisión sistemática y metaanálisis",
+          "Precisión 3D de impresiones digitales vs convencionales en arcada completa"
+        ],
+        [
+          "Michelinakis et al., 2021",
+          "Revisión narrativa",
+          "Flujo digital directo en restauraciones monolíticas de zirconio y disilicato de litio"
+        ],
+        [
+          "Rutkūnas et al., 2024",
+          "Revisión narrativa",
+          "Evolución de tecnologías IOS, registros oclusales y ajuste de prótesis"
+        ]
+      ]
+    },
+    {
+      "t": "h2",
+      "c": "Aplicabilidad de materiales y técnicas de fabricación aditiva"
+    },
+    {
+      "t": "p",
+      "c": "La implementación de tecnologías basadas en estereolitografía para la impresión 3D de materiales restauradores ha abierto nuevas vías en el flujo de trabajo digital (Della Bona et al., 2021). La evaluación cualitativa de estos biomateriales permite comprender su comportamiento clínico y su integración en la cadena de producción remota."
+    },
+    {
+      "t": "h2",
+      "c": "Consideraciones biológicas del perfil de emergencia en el diseño CAD"
+    },
+    {
+      "t": "p",
+      "c": "El diseño prostodóntico, en particular el perfil de emergencia y el ángulo restaurador, juega un papel determinante en la salud de los tejidos periimplantarios (Pirc et al., 2026). Los flujos de trabajo CAD/CAM facilitan la creación de contornos cóncavos y perfiles optimizados que favorecen la estabilidad ósea marginal y la salud de los tejidos blandos."
+    },
+    {
+      "t": "quote",
+      "c": "El diseño del cuerpo de escaneo intraoral y su correcta integración en el flujo digital son determinantes para la precisión en prostodoncia sobre implantes.",
+      "author": "Mizumoto et al., J Prosthet Dent, 2018"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué impacto tiene el diseño del cuerpo de escaneo en el flujo digital?",
+      "a": "El diseño de los cuerpos de escaneo intraoral presenta variabilidad y condiciona de forma directa la precisión del proceso de digitalización y el diseño CAD subsiguiente (Mizumoto et al., 2018)."
+    },
+    {
+      "q": "¿Cómo se comparan las impresiones digitales frente a las convencionales en arcadas completas?",
+      "a": "La precisión tridimensional varía según el número de implantes y la tecnología utilizada, abarcando tanto escáneres intraorales como sistemas de fotogrametría (Alfaraj et al., 2026)."
+    }
+  ],
+  "referencias": [
+    {
+      "autores": "Mizumoto RM, Yilmaz B.",
+      "titulo": "Intraoral scan bodies in implant dentistry: A systematic review",
+      "revista": "J Prosthet Dent",
+      "año": "2018",
+      "vol": "120",
+      "num": "3",
+      "pags": "343-352",
+      "doi": "10.1016/j.prosdent.2017.10.029",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/29627211/",
+      "verificada": true
+    },
+    {
+      "autores": "Michelinakis G, Apostolakis D, Kamposiora P, Papavasiliou G, Özcan M.",
+      "titulo": "The direct digital workflow in fixed implant prosthodontics: a narrative review",
+      "revista": "BMC Oral Health",
+      "año": "2021",
+      "vol": "21",
+      "num": "1",
+      "pags": "37",
+      "doi": "10.1186/s12903-021-01398-2",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/33478459/",
+      "verificada": true
+    },
+    {
+      "autores": "Rutkūnas V, Auškalnis L, Pletkus J.",
+      "titulo": "Intraoral scanners in implant prosthodontics. A narrative review",
+      "revista": "J Dent",
+      "año": "2024",
+      "vol": "148",
+      "num": "",
+      "pags": "105152",
+      "doi": "10.1016/j.jdent.2024.105152",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/38909643/",
+      "verificada": true
+    },
+    {
+      "autores": "Della Bona A, Cantelli V, Britto VT, Collares KF, Stansbury JW.",
+      "titulo": "3D printing restorative materials using a stereolithographic technique: a systematic review",
+      "revista": "Dent Mater",
+      "año": "2021",
+      "vol": "37",
+      "num": "2",
+      "pags": "336-350",
+      "doi": "10.1016/j.dental.2020.11.030",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/33353734/",
+      "verificada": true
+    },
+    {
+      "autores": "Alfaraj A, Alqudaihi F, Khurshid Z, Qadiri O, Lin WS.",
+      "titulo": "Comparative analyses of accuracy between digital and conventional impressions for complete-arch implant-supported fixed dental prostheses-A systematic review and meta-analysis",
+      "revista": "J Prosthodont",
+      "año": "2026",
+      "vol": "35",
+      "num": "3",
+      "pags": "252-274",
+      "doi": "10.1111/jopr.14094",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/40660725/",
+      "verificada": true
+    },
+    {
+      "autores": "Pirc M, Esquivel J, Patrizzi A, Jung RE, Strauss FJ.",
+      "titulo": "Emergence Profile Angle Matters-Restoring Peri-Implant Health by Adjusting Prosthetics-A Narrative Review",
+      "revista": "J Esthet Restor Dent",
+      "año": "2026",
+      "vol": "38",
+      "num": "6",
+      "pags": "1188-1196",
+      "doi": "10.1111/jerd.70109",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41618482/",
+      "verificada": true
+    }
+  ]
+},
 
 /* ─────────────────────────────────────────────────── */
 {
